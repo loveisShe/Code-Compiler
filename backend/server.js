@@ -5,6 +5,10 @@ const connectDB = require("./config/db");
 
 const authRoutes = require("./routes/authRoutes");
 const submissionRoutes = require("./routes/submissionRoutes");
+const problemRoutes = require("./routes/problemRoutes");
+const testCaseRoutes = require("./routes/TestCaseRoutes");
+const compilerRoutes = require("./routes/compilerRoutes");
+
 
 dotenv.config();
 
@@ -33,6 +37,9 @@ app.use(express.json());
 // API Routes
 app.use("/api/auth", authRoutes);
 app.use("/api/submission", submissionRoutes);
+app.use("/api/problems", problemRoutes);
+app.use("/api/testcases", testCaseRoutes);
+app.use("/api/compiler", compilerRoutes);
 
 // Health API
 app.get("/health", (req, res) => {

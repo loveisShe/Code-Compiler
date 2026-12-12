@@ -1,32 +1,79 @@
-const Submission = require('../models/Submission');
+const Submission = require("../models/Submission");
+const Problem = require("../models/Problem");
+const { evaluateSubmission } = require("../services/evaluationService");
 
-const createSubmission = async (req, res, next) => {
+const createSubmission = async (req, res) => {
   try {
-    const { problemId, language, code, status } = req.body;
+    const { problemId, language, code } = req.body;
 
-    if (!problemId || !language || !code || !code.trim()) {
-      return res.status(400).json({ message: 'Problem ID, language, and code are required' });
+    if (!problemId || !language || !code) {
+      return res.status(400).json({
+        success: false,
+        message: "Problem ID, language and code are required"
+      });
     }
 
-    const allowedStatuses = ['Accepted', 'Wrong Answer', 'Compilation Error', 'Runtime Error'];
-    const finalStatus = allowedStatuses.includes(status) ? status : 'Accepted';
+    const problem = await Problem.findById(problemId);
+
+    if (!problem) {
+      return res.status(404).json({
+        success: false,
+        message: "Problem not found"
+      });
+    }
+
+    const supportedLanguages = [
+      "c",
+      "cpp",
+      "java",
+      "python",
+      "javascript"
+    ];
+
+    if (!supportedLanguages.includes(language.toLowerCase())) {
+      return res.status(400).json({
+        success: false,
+        message: "Unsupported programming language"
+      });
+    }
+
+    const result = await evaluateSubmission(
+      problemId,
+      code,
+      language
+    );
 
     const submission = await Submission.create({
-      user: req.user._id, // Attached by authMiddleware
+      user: req.user._id,
       problemId,
       language: language.toLowerCase(),
       code,
-      status: finalStatus,
+      status: result.verdict,
+      executionTime: `${result.executionTime} sec`
     });
 
     res.status(201).json({
-      message: 'Code submitted successfully',
+      success: true,
+      message: "Submission evaluated successfully",
       submission,
+      evaluation: {
+        verdict: result.verdict,
+        passedCount: result.passedCount,
+        totalTestCases: result.totalTestCases,
+        executionTime: result.executionTime
+      }
     });
+
   } catch (error) {
-    next(error);
+    res.status(500).json({
+      success: false,
+      message: "Submission failed",
+      error: error.message
+    });
   }
 };
+
+
 const getUserSubmissions = async (req, res, next) => {
   try {
     const { problemId, status, language, page = 1, limit = 10 } = req.query;
@@ -41,7 +88,7 @@ const getUserSubmissions = async (req, res, next) => {
     const [submissions, total] = await Promise.all([
       Submission.find(query)
         .populate('user', 'name email')
-        .sort({ createdAt: -1 }) // Latest submission first
+        .sort({ createdAt: -1 }) 
         .skip(skip)
         .limit(Number(limit)),
       Submission.countDocuments(query),
