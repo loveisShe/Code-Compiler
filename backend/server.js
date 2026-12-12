@@ -7,7 +7,7 @@ const authRoutes = require("./routes/authRoutes");
 const submissionRoutes = require("./routes/submissionRoutes");
 const problemRoutes = require("./routes/problemRoutes");
 const testCaseRoutes = require("./routes/TestCaseRoutes");
-const compilerRoutes = require("./routes/compilerRoutes");
+const compilerRoutes = require("./routes/CompilerRoutes");
 
 
 dotenv.config();

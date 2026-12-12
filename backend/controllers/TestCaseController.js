@@ -6,7 +6,7 @@ const createTestCase = async (req, res) => {
     const { problemId } = req.params;
     const { input, expectedOutput, isHidden } = req.body;
 
-    if (!input || expectedOutput === undefined) {
+    if (input === undefined || expectedOutput === undefined) {
       return res.status(400).json({
         success: false,
         message: "Input and expected output are required"
