@@ -1,18 +1,11 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useCallback } from 'react'
 import { Link } from 'react-router-dom'
 import { useAuth } from '../context/AuthContext'
 import { fetchUserSubmissions, calculateCurrentStreak } from '../utils/api'
 import Sidebar from '../components/Sidebar'
 import './DashboardPage.css'
 
-const DEFAULT_DATA = {
-  user: { id: 1, name: 'Shally', username: 'loveislearning' },
-  stats: { totalSolved: 8, totalSubmissions: 12, acceptanceRate: 67, dailyStreak: 2 },
-  difficultyCounts: { Easy: 5, Medium: 3, Hard: 0 },
-  difficultyTotals: { Easy: 6, Medium: 4, Hard: 3 },
-}
-
-function DifficultyBar({ label, colorClass, solved, total }) {
+function DifficultyBar({ label, solved, total }) {
   const [width, setWidth] = useState(0)
   const percentage = total > 0 ? Math.min(Math.round((solved / total) * 100), 100) : 0
 
@@ -25,7 +18,7 @@ function DifficultyBar({ label, colorClass, solved, total }) {
     <div className="diff-row">
       <div className="diff-header">
         <span className={`diff-label-${label.toLowerCase()}`}>{label}</span>
-        <span className="diff-count">{solved} solved</span>
+        <span className="diff-count">{solved} / {total} solved</span>
       </div>
       <div
         className="diff-track"
@@ -44,88 +37,132 @@ function DifficultyBar({ label, colorClass, solved, total }) {
   )
 }
 
+function formatDate(dateStr) {
+  if (!dateStr) return 'Recent'
+  const date = new Date(dateStr)
+  if (isNaN(date.getTime())) return dateStr
+  return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+}
+
 export default function DashboardPage() {
-  const { user: authUser, token } = useAuth()
+  const { user: authUser, token, logout } = useAuth()
   const [data, setData] = useState(null)
+  const [syncing, setSyncing] = useState(false)
+  const [syncError, setSyncError] = useState('')
+  const [lastSynced, setLastSynced] = useState(null)
 
-  useEffect(() => {
-    async function load() {
-      let questions = []
-      let subResult = { ok: false, submissions: [] }
+  const loadDashboard = useCallback(async (showSpinner = false) => {
+    if (showSpinner) setSyncing(true)
+    try {
+      const qRes = await fetch('/data/questions.json').catch(() => null)
+      const questions = qRes && qRes.ok ? await qRes.json() : []
 
-      try {
-        const qRes = await fetch('/data/questions.json').catch(() => null)
-        if (qRes && qRes.ok) questions = await qRes.json()
-        subResult = await fetchUserSubmissions(token, questions)
-      } catch (err) {
-        console.warn('Using fallback dashboard data:', err)
-      }
-
-      const submissions = subResult.submissions
-
-      // Difficulty totals from questions
       const diffTotal = { Easy: 0, Medium: 0, Hard: 0 }
       if (Array.isArray(questions) && questions.length > 0) {
         questions.forEach(q => {
           const d = q.difficulty ? q.difficulty.charAt(0).toUpperCase() + q.difficulty.slice(1).toLowerCase() : 'Easy'
           if (diffTotal[d] !== undefined) diffTotal[d]++
         })
-      } else {
-        Object.assign(diffTotal, DEFAULT_DATA.difficultyTotals)
       }
 
-      if (subResult.ok) {
-        const accepted = submissions.filter(s => String(s.status).trim().toLowerCase() === 'accepted')
-        const solvedKeys = new Set(accepted.map(s => s.problemId || s.problem))
+      const subResult = await fetchUserSubmissions(token, questions)
 
-        const totalSubs = submissions.length
-        const totalSolved = solvedKeys.size
-        const acceptRate = totalSubs > 0 ? Math.round((accepted.length / totalSubs) * 100) : 0
-        const streak = calculateCurrentStreak(submissions)
-
-        const diffSolved = { Easy: 0, Medium: 0, Hard: 0 }
-        const seen = new Set()
-        accepted.forEach(sub => {
-          const key = sub.problemId || sub.problem
-          if (!seen.has(key)) {
-            seen.add(key)
-            const d = sub.difficulty
-              ? sub.difficulty.charAt(0).toUpperCase() + sub.difficulty.slice(1).toLowerCase()
-              : 'Easy'
-            if (diffSolved[d] !== undefined) diffSolved[d]++
-          }
-        })
-
-        setData({
-          user: DEFAULT_DATA.user,
-          totalSolved,
-          totalSubs,
-          acceptRate,
-          streak,
-          diffSolved,
-          diffTotal,
-        })
-      } else {
-        setData({
-          user: DEFAULT_DATA.user,
-          totalSolved: DEFAULT_DATA.stats.totalSolved,
-          totalSubs: DEFAULT_DATA.stats.totalSubmissions,
-          acceptRate: DEFAULT_DATA.stats.acceptanceRate,
-          streak: DEFAULT_DATA.stats.dailyStreak,
-          diffSolved: DEFAULT_DATA.difficultyCounts,
-          diffTotal,
-        })
+      if (subResult.status === 401) {
+        logout()
+        return
       }
+
+      if (!subResult.ok) {
+        setSyncError('Could not fetch live submissions from backend (make sure server on port 5001 is running).')
+        setData(prev => prev || {
+          totalSolved: 0,
+          totalSubs: 0,
+          acceptRate: 0,
+          streak: 0,
+          diffSolved: { Easy: 0, Medium: 0, Hard: 0 },
+          diffTotal,
+          recentSubmissions: [],
+        })
+        return
+      }
+
+      setSyncError('')
+      const submissions = subResult.submissions
+      const accepted = submissions.filter(s => String(s.status).trim().toLowerCase() === 'accepted')
+      const solvedKeys = new Set(accepted.map(s => String(s.problemId || s.problem)))
+
+      const totalSubs = subResult.total ?? submissions.length
+      const totalSolved = solvedKeys.size
+      const acceptRate = submissions.length > 0 ? Math.round((accepted.length / submissions.length) * 100) : 0
+      const streak = calculateCurrentStreak(submissions)
+
+      const diffSolved = { Easy: 0, Medium: 0, Hard: 0 }
+      const seen = new Set()
+      accepted.forEach(sub => {
+        const key = String(sub.problemId || sub.problem)
+        if (!seen.has(key)) {
+          seen.add(key)
+          const d = sub.difficulty
+            ? sub.difficulty.charAt(0).toUpperCase() + sub.difficulty.slice(1).toLowerCase()
+            : 'Easy'
+          if (diffSolved[d] !== undefined) diffSolved[d]++
+        }
+      })
+
+      setData({
+        totalSolved,
+        totalSubs,
+        acceptRate,
+        streak,
+        diffSolved,
+        diffTotal,
+        recentSubmissions: submissions.slice(0, 5),
+      })
+      setLastSynced(new Date())
+    } catch (err) {
+      setSyncError('Could not connect to backend server.')
+      setData(prev => prev || {
+        totalSolved: 0,
+        totalSubs: 0,
+        acceptRate: 0,
+        streak: 0,
+        diffSolved: { Easy: 0, Medium: 0, Hard: 0 },
+        diffTotal: { Easy: 0, Medium: 0, Hard: 0 },
+        recentSubmissions: [],
+      })
+    } finally {
+      setSyncing(false)
     }
-    load()
-  }, [token])
+  }, [token, logout])
+
+  useEffect(() => {
+    loadDashboard(true)
+
+    // Real-time refresh when tab regains focus or every 15s while active
+    const handleFocus = () => loadDashboard(false)
+    const handleVisibility = () => {
+      if (document.visibilityState === 'visible') loadDashboard(false)
+    }
+
+    window.addEventListener('focus', handleFocus)
+    document.addEventListener('visibilitychange', handleVisibility)
+    const interval = setInterval(() => {
+      if (document.visibilityState === 'visible') loadDashboard(false)
+    }, 15000)
+
+    return () => {
+      window.removeEventListener('focus', handleFocus)
+      document.removeEventListener('visibilitychange', handleVisibility)
+      clearInterval(interval)
+    }
+  }, [loadDashboard])
 
   if (!data) {
     return (
       <div className="app-layout">
         <Sidebar />
         <div className="main-content-area" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-          <p style={{ color: 'var(--text-muted)' }}>Loading...</p>
+          <p style={{ color: 'var(--text-muted)' }}>Loading live dashboard...</p>
         </div>
       </div>
     )
@@ -137,11 +174,41 @@ export default function DashboardPage() {
       <div className="main-content-area">
         <main className="dashboard-container">
           {/* Header */}
-          <header className="dashboard-page-header">
-            <p className="journey-eyebrow">YOUR CODING JOURNEY</p>
-            <h1 className="journey-title">Welcome back, {authUser?.name || data.user.name}! 👋</h1>
-            <p className="journey-subtitle">Keep solving. Keep growing.</p>
+          <header className="dashboard-page-header dashboard-header-row">
+            <div>
+              <p className="journey-eyebrow">YOUR CODING JOURNEY</p>
+              <h1 className="journey-title">Welcome back, {authUser?.name || 'Developer'}! 👋</h1>
+              <p className="journey-subtitle">Keep solving. Keep growing.</p>
+            </div>
+
+            <div className="live-sync-bar">
+              <span className={`live-pill${syncError ? ' offline' : ''}`}>
+                <span className="live-dot" />
+                {syncError
+                  ? 'Offline'
+                  : lastSynced
+                    ? `Live • ${lastSynced.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' })}`
+                    : 'Live'}
+              </span>
+              <button
+                type="button"
+                className="btn-refresh"
+                onClick={() => loadDashboard(true)}
+                disabled={syncing}
+              >
+                {syncing ? 'Syncing...' : '↻ Refresh'}
+              </button>
+            </div>
           </header>
+
+          {syncError && (
+            <div className="sync-error-banner" role="alert">
+              <span>⚠️ {syncError}</span>
+              <button type="button" className="btn-retry-inline" onClick={() => loadDashboard(true)}>
+                Retry
+              </button>
+            </div>
+          )}
 
           {/* Stats Card */}
           <section className="journey-card" aria-label="User Coding Journey">
@@ -193,7 +260,7 @@ export default function DashboardPage() {
                   </span>
                   <span className="stat-title">Current Streak</span>
                 </div>
-                <span className="stat-number">{data.streak} days</span>
+                <span className="stat-number">{data.streak} {data.streak === 1 ? 'day' : 'days'}</span>
               </article>
             </div>
 
@@ -228,9 +295,68 @@ export default function DashboardPage() {
               <span className="action-arrow">→</span>
             </Link>
           </section>
+
+          {/* Recent Submissions (Live from MongoDB) */}
+          <section className="submissions-section-card" aria-label="Recent Submissions">
+            <div className="section-head-row">
+              <div>
+                <h2 className="section-title">Recent Submissions</h2>
+                <p className="section-subtitle">Your latest problem-solving activity synced from database.</p>
+              </div>
+              <Link to="/history" className="view-all-link">View All →</Link>
+            </div>
+
+            <div className="table-responsive">
+              <table className="submissions-table">
+                <thead>
+                  <tr>
+                    <th>Problem</th>
+                    <th>Topic</th>
+                    <th>Difficulty</th>
+                    <th>Language</th>
+                    <th>Status</th>
+                    <th>Time</th>
+                    <th>Date</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {data.recentSubmissions.length === 0 ? (
+                    <tr>
+                      <td colSpan={7} className="empty-state">
+                        No submissions yet. Solve a problem to see real-time stats here!
+                      </td>
+                    </tr>
+                  ) : (
+                    data.recentSubmissions.map((sub, idx) => {
+                      const diffLower = (sub.difficulty || 'Easy').toLowerCase()
+                      const isAccepted = String(sub.status).trim().toLowerCase() === 'accepted'
+                      return (
+                        <tr key={sub.id || idx}>
+                          <td>
+                            <Link to={`/problems/${sub.problemId || 1}`} className="problem-link">
+                              {sub.problem}
+                            </Link>
+                          </td>
+                          <td><span style={{ color: '#94a3b8', fontSize: '13px' }}>{sub.topic}</span></td>
+                          <td><span className={`badge-diff badge-${diffLower}`}>{sub.difficulty}</span></td>
+                          <td><span className="lang-tag">{sub.language}</span></td>
+                          <td>
+                            <span className={`badge-status ${isAccepted ? 'status-accepted' : 'status-wrong'}`}>
+                              {isAccepted ? '✓ Accepted' : `✕ ${sub.status}`}
+                            </span>
+                          </td>
+                          <td><span style={{ color: '#94a3b8', fontSize: '12.5px' }}>{sub.executionTime || '—'}</span></td>
+                          <td><span style={{ color: '#64748b', fontSize: '12.5px' }}>{formatDate(sub.date)}</span></td>
+                        </tr>
+                      )
+                    })
+                  )}
+                </tbody>
+              </table>
+            </div>
+          </section>
         </main>
       </div>
     </div>
   )
 }
-

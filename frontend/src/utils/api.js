@@ -1,6 +1,6 @@
 /**
  * Base API URL: uses Vite proxy (/api) during local dev on port 5173,
- * otherwise falls back to direct backend port 8000 (or VITE_API_URL).
+ * otherwise falls back to direct backend port 5001 (or VITE_API_URL).
  */
 export function getApiBase() {
   if (import.meta.env.VITE_API_URL) {
@@ -9,27 +9,27 @@ export function getApiBase() {
   if (typeof window !== 'undefined' && window.location.port === '5173') {
     return '/api'
   }
-  return 'http://localhost:8000/api'
+  return 'http://localhost:5001/api'
 }
 
 /**
- * Fetch authenticated user's submissions from GET /api/submission
+ * Fetch authenticated user's submissions from GET /api/submission/history
  * and enrich them with question metadata (title, topic, difficulty)
  * from questions.json when matching by problemId.
  */
 export async function fetchUserSubmissions(token, questions = []) {
   if (!token) {
-    return { ok: false, submissions: [] }
+    return { ok: false, status: 401, total: 0, submissions: [] }
   }
 
-  const res = await fetch(`${getApiBase()}/submission`, {
+  const res = await fetch(`${getApiBase()}/submission/history?limit=1000`, {
     headers: {
       Authorization: `Bearer ${token}`,
     },
   })
 
   if (!res.ok) {
-    return { ok: false, submissions: [] }
+    return { ok: false, status: res.status, total: 0, submissions: [] }
   }
 
   const data = await res.json()
@@ -55,7 +55,12 @@ export async function fetchUserSubmissions(token, questions = []) {
     }
   })
 
-  return { ok: true, submissions: normalized }
+  return {
+    ok: true,
+    status: res.status,
+    total: typeof data?.total === 'number' ? data.total : normalized.length,
+    submissions: normalized,
+  }
 }
 
 /**

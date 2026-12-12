@@ -15,7 +15,10 @@ const protect = async(req, res, next) => {
 
         const token = authHeader.split(" ")[1];
 
-        const decoded = jwt.verify(token, process.env.JWT_SECRET);
+        const decoded = jwt.verify(
+            token,
+            process.env.JWT_SECRET || "code_compiler_backend_project"
+        );
 
         const user = await User.findById(decoded.userId).select("-password");
 
@@ -30,7 +33,7 @@ const protect = async(req, res, next) => {
 
         next();
     }catch(error){
-        return res.status(500).json({
+        return res.status(401).json({
             success: false,
             message: "Invalid or expired Token"
         });

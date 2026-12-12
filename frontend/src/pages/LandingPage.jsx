@@ -39,16 +39,19 @@ export default function LandingPage() {
     setModalOpen(true)
   }
 
-  const handleDashboardClick = (e) => {
+  const handleProtectedNav = (e, path, promptMsg) => {
     e.preventDefault()
     if (isAuthenticated) {
-      navigate('/dashboard')
+      navigate(path)
     } else {
       setModalMode('login')
-      setPromptMessage('Please sign in or create an account to open the Dashboard.')
+      setPromptMessage(promptMsg)
       setModalOpen(true)
     }
   }
+
+  const handleDashboardClick = (e) =>
+    handleProtectedNav(e, '/dashboard', 'Please sign in or create an account to open the Dashboard.')
 
   const handleProblemsClick = (e) => {
     e.preventDefault()
@@ -60,6 +63,9 @@ export default function LandingPage() {
       setModalOpen(true)
     }
   }
+
+  const handleHistoryClick = (e) =>
+    handleProtectedNav(e, '/history', 'Please sign in to view your Progress & Analytics.')
 
   return (
     <>
@@ -84,7 +90,7 @@ export default function LandingPage() {
                   </a>
                 </li>
                 <li>
-                  <a href="#history" onClick={handleDashboardClick} className="nav-link">
+                  <a href="#history" onClick={handleHistoryClick} className="nav-link">
                     Progress
                   </a>
                 </li>
@@ -207,7 +213,7 @@ export default function LandingPage() {
                 icon: '📊',
                 title: 'Deep Progress Analytics',
                 desc: 'Visualize your acceptance rates, topic-wise strengths, active coding streaks, and detailed submission history tables.',
-                onClick: handleDashboardClick,
+                onClick: handleHistoryClick,
                 action: 'View Analytics →',
               },
             ].map(({ icon, title, desc, onClick, action }) => (
@@ -287,7 +293,7 @@ export default function LandingPage() {
             <li><Link to="/">Home</Link></li>
             <li><a href="#dashboard" onClick={handleDashboardClick}>Dashboard</a></li>
             <li><a href="#problems" onClick={handleProblemsClick}>Problems</a></li>
-            <li><a href="#history" onClick={handleDashboardClick}>Analytics</a></li>
+            <li><a href="#history" onClick={handleHistoryClick}>Analytics</a></li>
             <li>
               {isAuthenticated ? (
                 <a href="#logout" onClick={logout}>Sign Out</a>

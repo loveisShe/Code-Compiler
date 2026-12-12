@@ -88,7 +88,7 @@ export function AuthProvider({ children }) {
       console.error('Login error:', err)
       return {
         success: false,
-        message: 'Could not connect to backend server. Make sure port 8000 is running.',
+        message: 'Could not connect to backend server. Make sure port 5001 is running.',
       }
     }
   }, [])
@@ -125,7 +125,7 @@ export function AuthProvider({ children }) {
       console.error('Signup error:', err)
       return {
         success: false,
-        message: 'Could not connect to backend server. Make sure port 8000 is running.',
+        message: 'Could not connect to backend server. Make sure port 5001 is running.',
       }
     }
   }, [])
@@ -135,6 +135,46 @@ export function AuthProvider({ children }) {
     setUser(null)
     localStorage.removeItem('codeTrackToken')
     localStorage.removeItem('codeTrackUser')
+  }, [])
+
+  const forgotPassword = useCallback(async (email) => {
+    try {
+      const res = await fetch(`${API_URL}/forgot-password`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email }),
+      })
+      const data = await res.json()
+      if (!res.ok || !data.success) {
+        return { success: false, message: data.message || 'Could not generate reset token' }
+      }
+      return { success: true, message: data.message, resetToken: data.resetToken }
+    } catch (err) {
+      return {
+        success: false,
+        message: 'Could not connect to backend server. Make sure port 5001 is running.',
+      }
+    }
+  }, [])
+
+  const resetPassword = useCallback(async (resetToken, newPassword) => {
+    try {
+      const res = await fetch(`${API_URL}/reset-password`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: resetToken, newPassword }),
+      })
+      const data = await res.json()
+      if (!res.ok || !data.success) {
+        return { success: false, message: data.message || 'Password reset failed' }
+      }
+      return { success: true, message: data.message }
+    } catch (err) {
+      return {
+        success: false,
+        message: 'Could not connect to backend server. Make sure port 5001 is running.',
+      }
+    }
   }, [])
 
   return (
@@ -147,6 +187,8 @@ export function AuthProvider({ children }) {
         login,
         signup,
         logout,
+        forgotPassword,
+        resetPassword,
       }}
     >
       {children}
