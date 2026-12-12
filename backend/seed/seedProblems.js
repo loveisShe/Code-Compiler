@@ -34,22 +34,11 @@ const seedProblems = async () => {
 
       await Problem.create({
         title: item.problem_name,
-
-        difficulty: item.difficulty || undefined,
-
-        topics: item.topics?.length
-          ? item.topics
-          : item.topic
-            ? [item.topic]
-            : [],
-
+        description: `DSA Sheet problem: ${item.problem_name}. Refer to the practice link for the full problem statement.`,
+        difficulty: item.difficulty,
+        topics: [item.topic],
         sheetOrder: item.id,
-
         leetcodeUrl: item.leetcode_url || "",
-
-        sources: item.sources || [],
-        phases: item.phases || [],
-
         constraints: [],
         examples: [],
         starterCode: {}
