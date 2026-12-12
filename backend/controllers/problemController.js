@@ -1,3 +1,4 @@
+const mongoose = require("mongoose");
 const Problem = require("../models/Problem");
 
 const getAllProblems = async (req, res) => {
@@ -55,7 +56,15 @@ const getAllProblems = async (req, res) => {
 
 const getProblemById = async (req, res) => {
   try {
+
     const { id } = req.params;
+
+    if (!mongoose.Types.ObjectId.isValid(id)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid problem ID"
+      });
+    }
 
     const problem = await Problem.findById(id);
 

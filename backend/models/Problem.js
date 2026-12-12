@@ -10,6 +10,7 @@ const problemSchema = new mongoose.Schema(
 
     description: {
       type: String,
+      default: ""
     },
 
     difficulty: {
