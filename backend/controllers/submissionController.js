@@ -1,34 +1,56 @@
 const Submission = require('../models/Submission');
+const { evaluateSubmission } = require('../services/evaluationService');
+
 const createSubmission = async (req, res, next) => {
   try {
-    const { problemId, language, code, status, executionTime } = req.body;
+    const { problemId, language, code } = req.body;
 
-    if(!problemId || !language || !code || !code.trim()) {
+    if (!problemId || !language || !code || !code.trim()) {
       return res.status(400).json({ message: 'Problem ID, language, and code are required' });
     }
 
-    const allowedStatuses = ['Accepted', 'Wrong Answer', 'Compilation Error', 'Runtime Error'];
-    const normalizedStatus = status === 'Time Limit Exceeded' ? 'Runtime Error' : status;
-    const finalStatus = allowedStatuses.includes(normalizedStatus) ? normalizedStatus : 'Accepted';
+    const normalizedLanguage = language.toLowerCase();
 
-    let formattedExecutionTime;
-    if (executionTime !== undefined && executionTime !== null && String(executionTime).trim() !== '') {
-      formattedExecutionTime = typeof executionTime === 'number' ? `${executionTime} ms` : String(executionTime).trim();
+    // Run code against all test cases of the problem via evaluationService
+    const evaluation = await evaluateSubmission(problemId, code, normalizedLanguage);
+
+    const allowedStatuses = [
+      'Accepted',
+      'Wrong Answer',
+      'Compilation Error',
+      'Runtime Error',
+      'Time Limit Exceeded',
+    ];
+
+    if (!allowedStatuses.includes(evaluation.verdict)) {
+      return res.status(500).json({ message: `Invalid evaluation verdict: ${evaluation.verdict}` });
     }
+
+    const formattedExecutionTime = `${Number(evaluation.executionTime || 0)} ms`;
 
     const submission = await Submission.create({
       user: req.user._id,
       problemId,
-      language: language.toLowerCase(),
-      ...(formattedExecutionTime && { executionTime: formattedExecutionTime }),
-
+      language: normalizedLanguage,
+      code,
+      status: evaluation.verdict,
+      executionTime: formattedExecutionTime,
     });
 
     res.status(201).json({
       message: 'Code submitted successfully',
+      evaluation: {
+        verdict: evaluation.verdict,
+        passedCount: evaluation.passedCount,
+        totalTestCases: evaluation.totalTestCases,
+        executionTime: formattedExecutionTime,
+      },
       submission,
     });
   } catch (error) {
+    if (error.message === 'No test cases found for this problem') {
+      return res.status(404).json({ message: error.message });
+    }
     next(error);
   }
 };
@@ -38,17 +60,18 @@ const getUserSubmissions = async (req, res, next) => {
     const { problemId, status, language, page = 1, limit = 10 } = req.query;
 
     const query = { user: req.user._id };
-    if(problemId) query.problemId = problemId;
+    if (problemId) query.problemId = problemId;
     if (status) query.status = status;
-    if(language) query.language = language.toLowerCase();
+    if (language) query.language = language.toLowerCase();
 
-    const skip = (Number(page)-1) * Number(limit);
+    const skip = (Number(page) - 1) * Number(limit);
+
     const [submissions, total] = await Promise.all([
       Submission.find(query)
-      .populate('User', 'name email')
-      .sort({ createdAt: -1 })
-      .skip(skip)
-      .limit(Number(limit)),
+        .populate('user', 'name email')
+        .sort({ createdAt: -1 })
+        .skip(skip)
+        .limit(Number(limit)),
       Submission.countDocuments(query),
     ]);
 
@@ -66,17 +89,18 @@ const getUserSubmissions = async (req, res, next) => {
 const getSubmissionById = async (req, res, next) => {
   try {
     const submission = await Submission.findById(req.params.id).populate('user', 'name email');
-    if(!submission) {
-      return res.status(404).json({ message: 'Submission not found '});
+
+    if (!submission) {
+      return res.status(404).json({ message: 'Submission not found' });
     }
 
-    if(submission.user._id.toString() !== req.user._id.toString()) {
+    if (submission.user._id.toString() !== req.user._id.toString()) {
       return res.status(403).json({ message: 'Not authorized to view this submission' });
     }
 
     res.status(200).json(submission);
   } catch (error) {
-    if(error.name === 'CastError') {
+    if (error.name === 'CastError') {
       return res.status(400).json({ message: 'Invalid submission ID' });
     }
     next(error);
@@ -85,23 +109,24 @@ const getSubmissionById = async (req, res, next) => {
 
 const deleteSubmission = async (req, res, next) => {
   try {
-    const submission = await Submission.findById(req.params._id);
+    const submission = await Submission.findById(req.params.id);
 
-    if(!submission) {
+    if (!submission) {
       return res.status(404).json({ message: 'Submission not found' });
     }
 
-    if(submission.user.toString() !== req.user._id.toString()) {
+    if (submission.user.toString() !== req.user._id.toString()) {
       return res.status(403).json({ message: 'Not authorized to delete this submission' });
     }
 
     await submission.deleteOne();
+
     res.status(200).json({
       message: 'Submission deleted successfully',
       id: req.params.id,
     });
   } catch (error) {
-    if(error.name === 'CastError') {
+    if (error.name === 'CastError') {
       return res.status(400).json({ message: 'Invalid submission ID' });
     }
     next(error);

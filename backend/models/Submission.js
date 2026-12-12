@@ -23,15 +23,21 @@ const submissionSchema = new mongoose.Schema(
     },
     status: {
       type: String,
-      enum: ['Accepted', 'Wrong Answer', 'Compilation Error', 'Runtime Error'],
-      default: 'Accepted',
+      enum: [
+        'Accepted',
+        'Wrong Answer',
+        'Compilation Error',
+        'Runtime Error',
+        'Time Limit Exceeded',
+      ],
+      required: true,
     },
     executionTime: {
       type: String, // e.g., "42 ms"
       default: '0 ms',
     },
   },
-  { timestamps: true } 
+  { timestamps: true }
 );
 
 submissionSchema.index({ user: 1, createdAt: -1 });
