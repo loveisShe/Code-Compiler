@@ -10,13 +10,11 @@ const problemSchema = new mongoose.Schema(
 
     description: {
       type: String,
-      required: true
     },
 
     difficulty: {
       type: String,
       enum: ["Easy", "Medium", "Hard"],
-      required: true
     },
 
     topics: {
@@ -57,6 +55,15 @@ const problemSchema = new mongoose.Schema(
       type: Map,
       of: String,
       default: {}
+    },
+    sources: {
+      type: [String],
+      default: []
+    },
+
+    phases: {
+      type: [String],
+      default: []
     }
   },
   {

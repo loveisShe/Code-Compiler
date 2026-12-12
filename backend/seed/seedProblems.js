@@ -13,7 +13,6 @@ const seedProblems = async () => {
     let skipped = 0;
 
     for (const item of problems) {
-      // Avoid duplicate sheet entries
       const existing = await Problem.findOne({
         sheetOrder: item.id
       });
@@ -23,7 +22,6 @@ const seedProblems = async () => {
         continue;
       }
 
-      // Avoid duplicating questions already present
       const existingTitle = await Problem.findOne({
         title: item.problem_name,
         sheetOrder: { $exists: false }
@@ -36,11 +34,22 @@ const seedProblems = async () => {
 
       await Problem.create({
         title: item.problem_name,
-        description: `DSA Sheet problem: ${item.problem_name}. Refer to the practice link for the full problem statement.`,
-        difficulty: item.difficulty,
-        topics: [item.topic],
+
+        difficulty: item.difficulty || undefined,
+
+        topics: item.topics?.length
+          ? item.topics
+          : item.topic
+            ? [item.topic]
+            : [],
+
         sheetOrder: item.id,
+
         leetcodeUrl: item.leetcode_url || "",
+
+        sources: item.sources || [],
+        phases: item.phases || [],
+
         constraints: [],
         examples: [],
         starterCode: {}
