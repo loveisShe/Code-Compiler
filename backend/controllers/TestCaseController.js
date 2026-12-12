@@ -1,3 +1,4 @@
+const mongoose = require("mongoose");
 const TestCase = require("../models/TestCase");
 const Problem = require("../models/Problem");
 
@@ -10,6 +11,13 @@ const createTestCase = async (req, res) => {
       return res.status(400).json({
         success: false,
         message: "Input and expected output are required"
+      });
+    }
+
+    if (!mongoose.Types.ObjectId.isValid(problemId)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid problem ID"
       });
     }
 
@@ -47,6 +55,13 @@ const createTestCase = async (req, res) => {
 const getPublicTestCases = async (req, res) => {
   try {
     const { problemId } = req.params;
+
+    if (!mongoose.Types.ObjectId.isValid(problemId)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid problem ID"
+      });
+    }
 
     const testCases = await TestCase.find({
       problem: problemId,

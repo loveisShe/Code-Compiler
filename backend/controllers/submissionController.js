@@ -1,3 +1,5 @@
+const mongoose = require('mongoose');
+const Problem = require('../models/Problem');
 const Submission = require('../models/Submission');
 const { evaluateSubmission } = require('../services/evaluationService');
 
@@ -9,7 +11,29 @@ const createSubmission = async (req, res, next) => {
       return res.status(400).json({ message: 'Problem ID, language, and code are required' });
     }
 
-    const normalizedLanguage = language.toLowerCase();
+    if (!mongoose.Types.ObjectId.isValid(problemId)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Invalid problem ID',
+      });
+    }
+
+    const supportedLanguages = ['c', 'cpp', 'java', 'python', 'javascript'];
+    const normalizedLanguage = String(language).toLowerCase();
+    if (!supportedLanguages.includes(normalizedLanguage)) {
+      return res.status(400).json({
+        success: false,
+        message: 'Unsupported programming language',
+      });
+    }
+
+    const problemExists = await Problem.exists({ _id: problemId });
+    if (!problemExists) {
+      return res.status(404).json({
+        success: false,
+        message: 'Problem not found',
+      });
+    }
 
     // Run code against all test cases of the problem via evaluationService
     const evaluation = await evaluateSubmission(problemId, code, normalizedLanguage);

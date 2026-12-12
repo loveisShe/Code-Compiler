@@ -68,12 +68,6 @@ export const authApi = {
 
   getMe: (token) =>
     request('/auth/getme', { method: 'GET', token, requiresAuth: true }),
-
-  forgotPassword: (payload) =>
-    request('/auth/forgot-password', { method: 'POST', body: payload }),
-
-  resetPassword: (payload) =>
-    request('/auth/reset-password', { method: 'POST', body: payload }),
 };
 
 export const problemsApi = {

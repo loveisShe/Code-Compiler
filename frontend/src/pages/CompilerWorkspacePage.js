@@ -598,7 +598,9 @@ export default function CompilerWorkspacePage() {
                   )}
                   {execState.executionTime !== undefined && execState.executionTime !== null && (
                     <span className="badge mono">
-                      Runtime: {execState.executionTime} sec
+                      Runtime: {String(execState.executionTime).toLowerCase().includes('ms')
+                        ? execState.executionTime
+                        : `${execState.executionTime} ms`}
                     </span>
                   )}
                 </div>
@@ -615,7 +617,7 @@ export default function CompilerWorkspacePage() {
                     {execState.status}
                   </span>
                   {execState.executionTime !== undefined && execState.executionTime !== null && execState.executionTime !== '' && (
-                    <span className="badge mono">Time: {execState.executionTime}s</span>
+                    <span className="badge mono">Time: {execState.executionTime} ms</span>
                   )}
                   {execState.memory !== undefined && execState.memory !== null && execState.memory !== '' && (
                     <span className="badge mono">Memory: {execState.memory} KB</span>

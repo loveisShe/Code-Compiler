@@ -113,31 +113,6 @@ export function AuthProvider({ children }) {
     }
   }, [persistSession]);
 
-  const forgotPassword = useCallback(async (email) => {
-    try {
-      const data = await authApi.forgotPassword({ email });
-      return {
-        success: !!data?.success,
-        message: data?.message || 'Reset token generated',
-        resetToken: data?.resetToken || '',
-      };
-    } catch (err) {
-      return { success: false, message: err.message || 'Request failed' };
-    }
-  }, []);
-
-  const resetPassword = useCallback(async (resetToken, newPassword) => {
-    try {
-      const data = await authApi.resetPassword({ token: resetToken, newPassword });
-      return {
-        success: !!data?.success,
-        message: data?.message || 'Password updated',
-      };
-    } catch (err) {
-      return { success: false, message: err.message || 'Password reset failed' };
-    }
-  }, []);
-
   const logout = useCallback(() => {
     clearSession();
   }, [clearSession]);
@@ -151,8 +126,6 @@ export function AuthProvider({ children }) {
         isAuthenticated: !!token && !!user,
         login,
         signup,
-        forgotPassword,
-        resetPassword,
         logout,
       }}
     >
@@ -166,3 +139,4 @@ export function useAuth() {
   if (!ctx) throw new Error('useAuth must be used within AuthProvider');
   return ctx;
 }
+ 

@@ -1,7 +1,6 @@
 const User = require("../models/User");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
-const crypto = require("crypto");
 
 if (!process.env.JWT_SECRET) {
     throw new Error("JWT_SECRET is not defined in environment variables");
