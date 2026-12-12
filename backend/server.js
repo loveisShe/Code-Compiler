@@ -6,7 +6,7 @@ const connectDB = require("./config/db");
 const authRoutes = require("./routes/authRoutes");
 const submissionRoutes = require("./routes/submissionRoutes");
 const problemRoutes = require("./routes/problemRoutes");
-const testCaseRoutes = require("./routes/TestCaseRoutes");
+const testCaseRoutes = require("./routes/testCaseRoutes");
 const compilerRoutes = require("./routes/CompilerRoutes");
 
 

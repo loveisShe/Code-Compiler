@@ -3,11 +3,15 @@ const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 const crypto = require("crypto");
 
-const signup = async(req , res) => {
-    try{
-        const {name , email , password} = req.body;
+if (!process.env.JWT_SECRET) {
+    throw new Error("JWT_SECRET is not defined in environment variables");
+}
 
-        if(!name || !email || !password){
+const signup = async (req, res) => {
+    try {
+        const { name, email, password } = req.body;
+
+        if (!name || !email || !password) {
             return res.status(400).json({
                 success: false,
                 message: "All fields are required"
@@ -16,7 +20,7 @@ const signup = async(req , res) => {
 
         const normalizeEmail = email.trim().toLowerCase();
 
-        if(password.length < 6){
+        if (password.length < 6) {
             return res.status(400).json({
                 success: false,
                 message: "Password must be atleast 6 characters"
@@ -25,7 +29,7 @@ const signup = async(req , res) => {
 
         const existingUser = await User.findOne({ email: normalizeEmail });
 
-        if(existingUser){
+        if (existingUser) {
             return res.status(409).json({
                 success: false,
                 message: "User already exists"
@@ -42,7 +46,7 @@ const signup = async(req , res) => {
 
         const token = jwt.sign(
             { userId: newUser._id },
-            process.env.JWT_SECRET || "code_compiler_backend_project",
+            process.env.JWT_SECRET,
             { expiresIn: "7d" }
         );
 
@@ -56,8 +60,8 @@ const signup = async(req , res) => {
                 email: newUser.email,
             }
         });
-    }catch(error){
-        console.log("SignUp Error: " , error);
+    } catch (error) {
+        console.log("SignUp Error: ", error);
 
         return res.status(500).json({
             success: false,
@@ -66,22 +70,22 @@ const signup = async(req , res) => {
     }
 };
 
-const login = async(req, res) => {
-    try{
-        const{ email , password } = req.body;
+const login = async (req, res) => {
+    try {
+        const { email, password } = req.body;
 
-        if(!email || !password){
+        if (!email || !password) {
             return res.status(400).json({
-                success: false ,
+                success: false,
                 message: "All fields are required"
             });
         }
 
         const user = await User.findOne({
-            email : email.trim().toLowerCase()
+            email: email.trim().toLowerCase()
         });
 
-        if(!user){
+        if (!user) {
             return res.status(401).json({
                 success: false,
                 message: "Invalid email or password"
@@ -93,7 +97,7 @@ const login = async(req, res) => {
             user.password
         );
 
-        if(!isPasswordValid){
+        if (!isPasswordValid) {
             return res.status(401).json({
                 success: false,
                 message: "Invalid email or password"
@@ -102,7 +106,7 @@ const login = async(req, res) => {
 
         const token = jwt.sign(
             { userId: user._id },
-            process.env.JWT_SECRET || "code_compiler_backend_project",
+            process.env.JWT_SECRET,
             { expiresIn: "7d" }
         );
 
@@ -116,8 +120,8 @@ const login = async(req, res) => {
                 email: user.email
             }
         });
-    }catch(error){
-        console.log("Login error: " , error);
+    } catch (error) {
+        console.log("Login error: ", error);
 
         return res.status(500).json({
             success: false,
@@ -126,7 +130,7 @@ const login = async(req, res) => {
     }
 };
 
-const getme = async(req, res) => {
+const getme = async (req, res) => {
     return res.status(200).json({
         success: true,
         user: {
@@ -137,11 +141,11 @@ const getme = async(req, res) => {
     });
 };
 
-const forgotPassword = async(req, res) => {
-    try{
+const forgotPassword = async (req, res) => {
+    try {
         const { email } = req.body;
 
-        if(!email){
+        if (!email) {
             return res.status(400).json({
                 success: false,
                 message: "Please provide your email"
@@ -152,7 +156,7 @@ const forgotPassword = async(req, res) => {
             email: email.toLowerCase().trim()
         });
 
-        if(!user){
+        if (!user) {
             return res.status(400).json({
                 success: false,
                 message: "User not found"
@@ -168,13 +172,12 @@ const forgotPassword = async(req, res) => {
 
         await user.save();
 
-        return res.status(200).json({
+        res.status(200).json({
             success: true,
-            message: "Password reset token generates Sucessfully",
-            resetToken
+            message: "If the email is registered, a password reset link will be sent."
         });
-    }catch(error){
-        console.log("Forgot Password error: " , error);
+    } catch (error) {
+        console.log("Forgot Password error: ", error);
 
         return res.status(500).json({
             success: false,
@@ -183,18 +186,18 @@ const forgotPassword = async(req, res) => {
     }
 };
 
-const resetPassword = async(req, res) => {
-    try{
-        const { token , newPassword } = req.body;
-        
-        if(!token || !newPassword){
+const resetPassword = async (req, res) => {
+    try {
+        const { token, newPassword } = req.body;
+
+        if (!token || !newPassword) {
             return res.status(404).json({
                 success: false,
                 message: "token an new Password are required"
             });
         }
 
-        if(newPassword.length < 6){
+        if (newPassword.length < 6) {
             return res.status(400).json({
                 success: false,
                 message: "Password must be at least 6 characters"
@@ -208,7 +211,7 @@ const resetPassword = async(req, res) => {
             resetPasswordExpires: { $gt: Date.now() }
         });
 
-        if(!user){
+        if (!user) {
             return res.status(400).json({
                 success: false,
                 message: "User not found"
@@ -217,14 +220,14 @@ const resetPassword = async(req, res) => {
 
         const isSamePassword = await bcrypt.compare(newPassword, user.password);
 
-        if(isSamePassword){
+        if (isSamePassword) {
             return res.status(400).json({
-                success: false ,
+                success: false,
                 message: "New password must be different from your current password"
             });
         }
 
-        const hashedPassword = await bcrypt.hash(newPassword , 10);
+        const hashedPassword = await bcrypt.hash(newPassword, 10);
 
         user.password = hashedPassword;
         user.resetPasswordToken = undefined;
@@ -236,11 +239,11 @@ const resetPassword = async(req, res) => {
             success: true,
             message: "Password updated successfully"
         });
-    }catch(error){
-        console.log("Reset Password error: " , error);
+    } catch (error) {
+        console.log("Reset Password error: ", error);
 
         return res.status(500).json({
-            success: false ,
+            success: false,
             message: "Internal server error"
         });
     }

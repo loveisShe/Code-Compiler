@@ -64,7 +64,7 @@ const executeCode = async (sourceCode, language, stdin = "") => {
                     compileOutput: result.compile_output,
                     message: result.message,
                     status: result.status.description,
-                    executionTime: result.time,
+                    executionTime: result.time ? Number(result.time) * 1000 : 0,
                     memory: result.memory
                 };
             }

@@ -12,9 +12,10 @@ const seedProblems = async () => {
     let inserted = 0;
     let skipped = 0;
 
+
     for (const item of problems) {
       const existing = await Problem.findOne({
-        sheetOrder: item.id
+        sheetOrder: item.sheetOrder
       });
 
       if (existing) {
@@ -23,7 +24,7 @@ const seedProblems = async () => {
       }
 
       const existingTitle = await Problem.findOne({
-        title: item.problem_name,
+        title: item.title,
         sheetOrder: { $exists: false }
       });
 
@@ -33,15 +34,17 @@ const seedProblems = async () => {
       }
 
       await Problem.create({
-        title: item.problem_name,
-        description: `DSA Sheet problem: ${item.problem_name}. Refer to the practice link for the full problem statement.`,
+        title: item.title,
+        description: item.description || "",
         difficulty: item.difficulty,
-        topics: [item.topic],
-        sheetOrder: item.id,
-        leetcodeUrl: item.leetcode_url || "",
-        constraints: [],
-        examples: [],
-        starterCode: {}
+        topics: item.topics,
+        sheetOrder: item.sheetOrder,
+        leetcodeUrl: item.leetcodeUrl || "",
+        constraints: item.constraints || [],
+        examples: item.examples || [],
+        starterCode: item.starterCode || {},
+        sources: item.sources || [],
+        phases: item.phases || []
       });
 
       inserted++;
