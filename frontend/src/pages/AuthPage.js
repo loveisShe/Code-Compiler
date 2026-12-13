@@ -1,18 +1,18 @@
 import { useState, useEffect } from 'react';
-import { useNavigate, useLocation } from 'react-router-dom';
+import { useNavigate, useLocation, Link } from 'react-router-dom';
 import { Terminal, Sun, Moon, Eye, EyeOff, AlertCircle, Loader2 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import { useToast } from '../context/ToastContext';
 
-export default function AuthPage() {
+export default function AuthPage({ initialMode = 'login' }) {
     const { isAuthenticated, login, signup } = useAuth();
     const { theme, toggleTheme } = useTheme();
     const { showToast } = useToast();
     const navigate = useNavigate();
     const location = useLocation();
 
-    const [mode, setMode] = useState('login'); // 'login' | 'signup' 
+    const [mode, setMode] = useState(initialMode); // 'login' | 'signup'
     const [name, setName] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
@@ -21,6 +21,12 @@ export default function AuthPage() {
     const [showPassword, setShowPassword] = useState(false);
 
     const redirectTo = location.state?.from?.pathname || '/problems';
+
+    useEffect(() => {
+        setMode(initialMode);
+        setError('');
+        setShowPassword(false);
+    }, [initialMode]);
 
     useEffect(() => {
         if (isAuthenticated) {
@@ -97,12 +103,12 @@ export default function AuthPage() {
     return (
         <div className="auth-shell">
             <header className="auth-topbar">
-                <div className="brand-wordmark">
+                <Link to="/" className="brand-wordmark">
                     <span className="brand-mark">
                         <Terminal size={14} strokeWidth={1.5} />
                     </span>
                     <span>CodeTrack</span>
-                </div>
+                </Link>
 
                 <button
                     type="button"

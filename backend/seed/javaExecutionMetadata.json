@@ -1,0 +1,7471 @@
+{
+  "1": {
+    "problemSheetOrder": 1,
+    "title": "Input Output",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "solve",
+    "parameterTypes": [
+      "int",
+      "String"
+    ],
+    "returnType": "void",
+    "outputMode": null,
+    "helpers": [],
+    "testCaseCount": 0,
+    "classificationStatus": "ambiguous_no_testcases",
+    "note": "No test cases in TestCases.json to verify output behavior."
+  },
+  "3": {
+    "problemSheetOrder": 3,
+    "title": "If ElseIf",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "getGrade",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "String",
+    "outputMode": null,
+    "helpers": [],
+    "testCaseCount": 0,
+    "classificationStatus": "ambiguous_no_testcases",
+    "note": "No test cases in TestCases.json to verify output behavior."
+  },
+  "4": {
+    "problemSheetOrder": 4,
+    "title": "Switch Case",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "dayName",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "6": {
+    "problemSheetOrder": 6,
+    "title": "For loops",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sumUsingFor",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "7": {
+    "problemSheetOrder": 7,
+    "title": "While loops",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sumUsingWhile",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "8": {
+    "problemSheetOrder": 8,
+    "title": "Functions (Pass by Reference and Value)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "update",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": null,
+    "helpers": [],
+    "testCaseCount": 0,
+    "classificationStatus": "ambiguous_no_testcases",
+    "note": "No test cases in TestCases.json to verify output behavior."
+  },
+  "12": {
+    "problemSheetOrder": 12,
+    "title": "Pattern 1",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern1",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "13": {
+    "problemSheetOrder": 13,
+    "title": "Pattern 2",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern2",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "14": {
+    "problemSheetOrder": 14,
+    "title": "Pattern 3",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern3",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "15": {
+    "problemSheetOrder": 15,
+    "title": "Pattern 4",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern4",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "16": {
+    "problemSheetOrder": 16,
+    "title": "Pattern 5",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern5",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "17": {
+    "problemSheetOrder": 17,
+    "title": "Pattern 6",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern6",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "18": {
+    "problemSheetOrder": 18,
+    "title": "Pattern 7",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern7",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "19": {
+    "problemSheetOrder": 19,
+    "title": "Pattern 8",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern8",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "20": {
+    "problemSheetOrder": 20,
+    "title": "Pattern 9",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern9",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "21": {
+    "problemSheetOrder": 21,
+    "title": "Pattern 10",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern10",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "22": {
+    "problemSheetOrder": 22,
+    "title": "Pattern 11",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern11",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "23": {
+    "problemSheetOrder": 23,
+    "title": "Pattern 12",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern12",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "24": {
+    "problemSheetOrder": 24,
+    "title": "Pattern 13",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern13",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "25": {
+    "problemSheetOrder": 25,
+    "title": "Pattern 14",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern14",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "26": {
+    "problemSheetOrder": 26,
+    "title": "Pattern 15",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern15",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "27": {
+    "problemSheetOrder": 27,
+    "title": "Pattern 16",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern16",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "28": {
+    "problemSheetOrder": 28,
+    "title": "Pattern 17",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern17",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "29": {
+    "problemSheetOrder": 29,
+    "title": "Pattern 18",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern18",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "30": {
+    "problemSheetOrder": 30,
+    "title": "Pattern 19",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern19",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "31": {
+    "problemSheetOrder": 31,
+    "title": "Pattern 20",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern20",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "32": {
+    "problemSheetOrder": 32,
+    "title": "Pattern 21",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern21",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "33": {
+    "problemSheetOrder": 33,
+    "title": "Pattern 22",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pattern22",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "36": {
+    "problemSheetOrder": 36,
+    "title": "Count all Digits of a Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countDigits",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "37": {
+    "problemSheetOrder": 37,
+    "title": "Reverse a number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverse",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "38": {
+    "problemSheetOrder": 38,
+    "title": "Palindrome Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isPalindrome",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "39": {
+    "problemSheetOrder": 39,
+    "title": "GCD of Two Numbers",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "gcd",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "40": {
+    "problemSheetOrder": 40,
+    "title": "Check if the Number is Armstrong",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isArmstrong",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 6,
+    "classificationStatus": "verified"
+  },
+  "41": {
+    "problemSheetOrder": 41,
+    "title": "Print all Divisors",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "getDivisors",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "42": {
+    "problemSheetOrder": 42,
+    "title": "Check for Prime Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isPrime",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 6,
+    "classificationStatus": "verified"
+  },
+  "43": {
+    "problemSheetOrder": 43,
+    "title": "Understand recursion by print something N times",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "printSomething",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": null,
+    "helpers": [],
+    "testCaseCount": 0,
+    "classificationStatus": "ambiguous_no_testcases",
+    "note": "No test cases in TestCases.json to verify output behavior."
+  },
+  "44": {
+    "problemSheetOrder": 44,
+    "title": "Print name N times using recursion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "printName",
+    "parameterTypes": [
+      "String",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "45": {
+    "problemSheetOrder": 45,
+    "title": "Print 1 to N using Recursion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "printNumbers",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "46": {
+    "problemSheetOrder": 46,
+    "title": "Print N to 1 using Recursion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "printReverse",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "stdout",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "47": {
+    "problemSheetOrder": 47,
+    "title": "Sum of First N Numbers",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sumOfN",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "long",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "48": {
+    "problemSheetOrder": 48,
+    "title": "Factorial of a given number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "factorial",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "long",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "49": {
+    "problemSheetOrder": 49,
+    "title": "Reverse an array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseArray",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "50": {
+    "problemSheetOrder": 50,
+    "title": "Check if String is Palindrome or Not",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isPalindrome",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "51": {
+    "problemSheetOrder": 51,
+    "title": "Fibonacci Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "fib",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "52": {
+    "problemSheetOrder": 52,
+    "title": "Basic Hashing",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countQueries",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "53": {
+    "problemSheetOrder": 53,
+    "title": "Counting Frequencies of Array Elements",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countFrequencies",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "54": {
+    "problemSheetOrder": 54,
+    "title": "Highest Occurring Element in an Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "mostFrequentElement",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "55": {
+    "problemSheetOrder": 55,
+    "title": "Selection Sort",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "selectionSort",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "56": {
+    "problemSheetOrder": 56,
+    "title": "Bubble Sort",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "bubbleSort",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "57": {
+    "problemSheetOrder": 57,
+    "title": "Insertion Sorting",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "insertionSort",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "58": {
+    "problemSheetOrder": 58,
+    "title": "Merge Sorting",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "mergeSort",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "59": {
+    "problemSheetOrder": 59,
+    "title": "Recursive Bubble Sort",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "bubbleSort",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "60": {
+    "problemSheetOrder": 60,
+    "title": "Recursive Insertion Sort",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "insertionSort",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "61": {
+    "problemSheetOrder": 61,
+    "title": "Quick Sorting",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "quickSort",
+    "parameterTypes": [
+      "int[]",
+      "int",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "62": {
+    "problemSheetOrder": 62,
+    "title": "Largest Element",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "largestElement",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "63": {
+    "problemSheetOrder": 63,
+    "title": "Second Largest Element",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "secondLargest",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "64": {
+    "problemSheetOrder": 64,
+    "title": "Check if the Array is Sorted II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "check",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "65": {
+    "problemSheetOrder": 65,
+    "title": "Remove duplicates from Sorted array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "removeDuplicates",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "66": {
+    "problemSheetOrder": 66,
+    "title": "Left Rotate Array by One",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rotateByOne",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "67": {
+    "problemSheetOrder": 67,
+    "title": "Left Rotate Array by K Places",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rotate",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "68": {
+    "problemSheetOrder": 68,
+    "title": "Move Zeros to End",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "moveZeroes",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "69": {
+    "problemSheetOrder": 69,
+    "title": "Linear Search",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "linearSearch",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "70": {
+    "problemSheetOrder": 70,
+    "title": "Union of two sorted arrays",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "unionArray",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "71": {
+    "problemSheetOrder": 71,
+    "title": "Find missing number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "missingNumber",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "72": {
+    "problemSheetOrder": 72,
+    "title": "Maximum Consecutive Ones",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findMaxConsecutiveOnes",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "73": {
+    "problemSheetOrder": 73,
+    "title": "Find the number that appears once, and other numbers twice.",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "singleNumber",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "74": {
+    "problemSheetOrder": 74,
+    "title": "Longest subarray with given sum K(positives)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestSubarray",
+    "parameterTypes": [
+      "int[]",
+      "long"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "75": {
+    "problemSheetOrder": 75,
+    "title": "Longest subarray with sum K",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestSubarray",
+    "parameterTypes": [
+      "int[]",
+      "long"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "76": {
+    "problemSheetOrder": 76,
+    "title": "Two Sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "twoSum",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "77": {
+    "problemSheetOrder": 77,
+    "title": "Sort an array of 0's 1's and 2's",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sortColors",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "78": {
+    "problemSheetOrder": 78,
+    "title": "Majority Element-I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "majorityElement",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "79": {
+    "problemSheetOrder": 79,
+    "title": "Kadane's Algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxSubArray",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "80": {
+    "problemSheetOrder": 80,
+    "title": "Print subarray with maximum subarray sum (extended version of above problem)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxSubArrayElements",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "81": {
+    "problemSheetOrder": 81,
+    "title": "Stock Buy and Sell",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProfit",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "82": {
+    "problemSheetOrder": 82,
+    "title": "Rearrange array elements by sign",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rearrangeArray",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "83": {
+    "problemSheetOrder": 83,
+    "title": "Next Permutation",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "nextPermutation",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "84": {
+    "problemSheetOrder": 84,
+    "title": "Leaders in an Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "leaders",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "85": {
+    "problemSheetOrder": 85,
+    "title": "Longest Consecutive Sequence in an Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestConsecutive",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "86": {
+    "problemSheetOrder": 86,
+    "title": "Set Matrix Zeroes",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "setZeroes",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "87": {
+    "problemSheetOrder": 87,
+    "title": "Rotate matrix by 90 degrees",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rotate",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "88": {
+    "problemSheetOrder": 88,
+    "title": "Print the matrix in spiral manner",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "spiralOrder",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "89": {
+    "problemSheetOrder": 89,
+    "title": "Count subarrays with given sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "subarraySum",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "90": {
+    "problemSheetOrder": 90,
+    "title": "Pascal's Triangle I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "generate",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "91": {
+    "problemSheetOrder": 91,
+    "title": "Majority Element-II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "majorityElementTwo",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "92": {
+    "problemSheetOrder": 92,
+    "title": "3 Sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "threeSum",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "93": {
+    "problemSheetOrder": 93,
+    "title": "4 Sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "fourSum",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "94": {
+    "problemSheetOrder": 94,
+    "title": "Largest Subarray with Sum 0",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxZeroSumLength",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "95": {
+    "problemSheetOrder": 95,
+    "title": "Count subarrays with given xor K",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countSubarraysXor",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "long",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "96": {
+    "problemSheetOrder": 96,
+    "title": "Merge Overlapping Subintervals",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "merge",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "97": {
+    "problemSheetOrder": 97,
+    "title": "Merge two sorted arrays without extra space",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "merge",
+    "parameterTypes": [
+      "int[]",
+      "int",
+      "int[]",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "98": {
+    "problemSheetOrder": 98,
+    "title": "Find the repeating and missing number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findRepeatingAndMissing",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "99": {
+    "problemSheetOrder": 99,
+    "title": "Count Inversions",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countInversions",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "long",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "100": {
+    "problemSheetOrder": 100,
+    "title": "Reverse Pairs",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reversePairs",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "101": {
+    "problemSheetOrder": 101,
+    "title": "Maximum Product Subarray in an Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProduct",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "102": {
+    "problemSheetOrder": 102,
+    "title": "Search X in sorted array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "search",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "103": {
+    "problemSheetOrder": 103,
+    "title": "Lower Bound",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lowerBound",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "104": {
+    "problemSheetOrder": 104,
+    "title": "Upper Bound",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "upperBound",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "105": {
+    "problemSheetOrder": 105,
+    "title": "Search insert position",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "searchInsert",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "106": {
+    "problemSheetOrder": 106,
+    "title": "Floor and Ceil in Sorted Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "getFloorAndCeil",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "107": {
+    "problemSheetOrder": 107,
+    "title": "First and last occurrence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "searchRange",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "108": {
+    "problemSheetOrder": 108,
+    "title": "Count Occurrences in a Sorted Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countOccurrences",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "109": {
+    "problemSheetOrder": 109,
+    "title": "Search in rotated sorted array-I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "search",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "110": {
+    "problemSheetOrder": 110,
+    "title": "Search in rotated sorted array-II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "search",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "111": {
+    "problemSheetOrder": 111,
+    "title": "Find minimum in Rotated Sorted Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findMin",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "112": {
+    "problemSheetOrder": 112,
+    "title": "Find out how many times the array is rotated",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findRotationCount",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "113": {
+    "problemSheetOrder": 113,
+    "title": "Single element in a Sorted Array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "singleNonDuplicate",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "114": {
+    "problemSheetOrder": 114,
+    "title": "Find peak element",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findPeakElement",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "115": {
+    "problemSheetOrder": 115,
+    "title": "Find square root of a number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "mySqrt",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "116": {
+    "problemSheetOrder": 116,
+    "title": "Find Nth root of a number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "nthRoot",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "117": {
+    "problemSheetOrder": 117,
+    "title": "Koko eating bananas",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minEatingSpeed",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "118": {
+    "problemSheetOrder": 118,
+    "title": "Minimum days to make M bouquets",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minDays",
+    "parameterTypes": [
+      "int[]",
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "119": {
+    "problemSheetOrder": 119,
+    "title": "Find the smallest divisor",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "smallestDivisor",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "120": {
+    "problemSheetOrder": 120,
+    "title": "Capacity to Ship Packages Within D Days",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "shipWithinDays",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "121": {
+    "problemSheetOrder": 121,
+    "title": "Kth Missing Positive Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findKthPositive",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "122": {
+    "problemSheetOrder": 122,
+    "title": "Aggressive Cows",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "aggressiveCows",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "123": {
+    "problemSheetOrder": 123,
+    "title": "Book Allocation Problem",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "allocateBooks",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "124": {
+    "problemSheetOrder": 124,
+    "title": "Split array - largest sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "splitArray",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "125": {
+    "problemSheetOrder": 125,
+    "title": "Painter's Partition",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "paintersPartition",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "126": {
+    "problemSheetOrder": 126,
+    "title": "Minimize Max Distance to Gas Station",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minmaxGasDist",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "double",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "127": {
+    "problemSheetOrder": 127,
+    "title": "Median of 2 sorted arrays",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findMedianSortedArrays",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "double",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "128": {
+    "problemSheetOrder": 128,
+    "title": "Kth element of 2 sorted arrays",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "kthElement",
+    "parameterTypes": [
+      "int[]",
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "129": {
+    "problemSheetOrder": 129,
+    "title": "Find row with maximum 1's",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rowWithMaxOnes",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "130": {
+    "problemSheetOrder": 130,
+    "title": "Search in a 2D matrix",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "searchMatrix",
+    "parameterTypes": [
+      "int[][]",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "131": {
+    "problemSheetOrder": 131,
+    "title": "Search in 2D matrix - II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "searchMatrix",
+    "parameterTypes": [
+      "int[][]",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "132": {
+    "problemSheetOrder": 132,
+    "title": "Find Peak Element - II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findPeakGrid",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "133": {
+    "problemSheetOrder": 133,
+    "title": "Matrix Median",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findMedian",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "134": {
+    "problemSheetOrder": 134,
+    "title": "Remove Outermost Parentheses",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "removeOuterParentheses",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "135": {
+    "problemSheetOrder": 135,
+    "title": "Reverse words in a given string / Palindrome Check",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseWords",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "136": {
+    "problemSheetOrder": 136,
+    "title": "Largest Odd Number in a String",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "largestOddNumber",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "137": {
+    "problemSheetOrder": 137,
+    "title": "Longest Common Prefix",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestCommonPrefix",
+    "parameterTypes": [
+      "String[]"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "138": {
+    "problemSheetOrder": 138,
+    "title": "Isomorphic String",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isIsomorphic",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "139": {
+    "problemSheetOrder": 139,
+    "title": "Rotate String",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rotateString",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "140": {
+    "problemSheetOrder": 140,
+    "title": "Check if two strings are anagram of each other",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isAnagram",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "141": {
+    "problemSheetOrder": 141,
+    "title": "Sort Characters by Frequency",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "frequencySort",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "142": {
+    "problemSheetOrder": 142,
+    "title": "Maximum Nesting Depth of the Parentheses",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxDepth",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "143": {
+    "problemSheetOrder": 143,
+    "title": "Roman to Integer",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "romanToInt",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "144": {
+    "problemSheetOrder": 144,
+    "title": "String to Integer (atoi)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "myAtoi",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 7,
+    "classificationStatus": "verified"
+  },
+  "145": {
+    "problemSheetOrder": 145,
+    "title": "Count Number of Substrings",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countSubstrings",
+    "parameterTypes": [
+      "String",
+      "int"
+    ],
+    "returnType": "long",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "146": {
+    "problemSheetOrder": 146,
+    "title": "Longest Palindromic Substring",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestPalindrome",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "147": {
+    "problemSheetOrder": 147,
+    "title": "Sum of Beauty of All Substrings",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "beautySum",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "148": {
+    "problemSheetOrder": 148,
+    "title": "Reverse every word in a string",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseWords",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "149": {
+    "problemSheetOrder": 149,
+    "title": "Introduction to Singly LinkedList",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "buildList",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "150": {
+    "problemSheetOrder": 150,
+    "title": "Insertion at the head of Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "insertAtHead",
+    "parameterTypes": [
+      "ListNode",
+      "int"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "151": {
+    "problemSheetOrder": 151,
+    "title": "Deletion of the head of LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "deleteHead",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "152": {
+    "problemSheetOrder": 152,
+    "title": "Find the length of the Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "getLength",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "153": {
+    "problemSheetOrder": 153,
+    "title": "Search in Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "searchList",
+    "parameterTypes": [
+      "ListNode",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "154": {
+    "problemSheetOrder": 154,
+    "title": "Introduction to Doubly LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "buildDoublyList",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_DLL"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "155": {
+    "problemSheetOrder": 155,
+    "title": "Insert node before head in Doubly Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "insertBeforeHead",
+    "parameterTypes": [
+      "Node",
+      "int"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_DLL"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "156": {
+    "problemSheetOrder": 156,
+    "title": "Delete head of Doubly Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "deleteHead",
+    "parameterTypes": [
+      "Node"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_DLL"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "157": {
+    "problemSheetOrder": 157,
+    "title": "Reverse a Doubly Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseList",
+    "parameterTypes": [
+      "Node"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_DLL"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "158": {
+    "problemSheetOrder": 158,
+    "title": "Middle of a LinkedList [TortoiseHare Method]",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "middleNode",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "159": {
+    "problemSheetOrder": 159,
+    "title": "Reverse a LinkedList [Iterative]",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseList",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "160": {
+    "problemSheetOrder": 160,
+    "title": "Reverse a LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseList",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "161": {
+    "problemSheetOrder": 161,
+    "title": "Detect a loop in LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "hasCycle",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified",
+    "note": "Input provides 2 lines: [nodeList] and cycle pos index."
+  },
+  "162": {
+    "problemSheetOrder": 162,
+    "title": "Find the starting point in LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "detectCycle",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified",
+    "note": "Input provides 2 lines: [nodeList] and cycle pos index; expectedOutput is cycle entry index (-1 if null)."
+  },
+  "163": {
+    "problemSheetOrder": 163,
+    "title": "Length of loop in LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lengthOfLoop",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified",
+    "note": "Input provides 2 lines: [nodeList] and cycle pos index."
+  },
+  "164": {
+    "problemSheetOrder": 164,
+    "title": "Check if LL is palindrome or not",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isPalindrome",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "165": {
+    "problemSheetOrder": 165,
+    "title": "Segregate odd and even nodes in Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "oddEvenList",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "166": {
+    "problemSheetOrder": 166,
+    "title": "Remove Nth node from the back of the LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "removeNthFromEnd",
+    "parameterTypes": [
+      "ListNode",
+      "int"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "167": {
+    "problemSheetOrder": 167,
+    "title": "Delete the middle node in LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "deleteMiddle",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "168": {
+    "problemSheetOrder": 168,
+    "title": "Sort LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sortList",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "169": {
+    "problemSheetOrder": 169,
+    "title": "Sort a Linked List of 0's 1's and 2's",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sortZeroOneTwo",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "170": {
+    "problemSheetOrder": 170,
+    "title": "Find the intersection point of Y LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "getIntersectionNode",
+    "parameterTypes": [
+      "ListNode",
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified",
+    "note": "Input provides 3 lines: [prefixA], [prefixB], [sharedTail]; expectedOutput is intersection node value."
+  },
+  "171": {
+    "problemSheetOrder": 171,
+    "title": "Add one to a number represented by LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "addOne",
+    "parameterTypes": [
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "172": {
+    "problemSheetOrder": 172,
+    "title": "Add two numbers in Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "addTwoNumbers",
+    "parameterTypes": [
+      "ListNode",
+      "ListNode"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "173": {
+    "problemSheetOrder": 173,
+    "title": "Delete all occurrences of a key in DLL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "deleteAllOccurrences",
+    "parameterTypes": [
+      "Node",
+      "int"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_DLL"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "174": {
+    "problemSheetOrder": 174,
+    "title": "Find Pairs with Given Sum in Doubly Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findPairsWithSum",
+    "parameterTypes": [
+      "Node",
+      "int"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [
+      "Node_DLL"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "175": {
+    "problemSheetOrder": 175,
+    "title": "Remove duplicates from sorted DLL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "removeDuplicates",
+    "parameterTypes": [
+      "Node"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_DLL"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "176": {
+    "problemSheetOrder": 176,
+    "title": "Reverse LL in group of given size K",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseKGroup",
+    "parameterTypes": [
+      "ListNode",
+      "int"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "177": {
+    "problemSheetOrder": 177,
+    "title": "Rotate a LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rotateRight",
+    "parameterTypes": [
+      "ListNode",
+      "int"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "178": {
+    "problemSheetOrder": 178,
+    "title": "Flattening of LL",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "flatten",
+    "parameterTypes": [
+      "Node"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_Child"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified",
+    "note": "Input is nested array of child chains; expectedOutput is flattened list."
+  },
+  "179": {
+    "problemSheetOrder": 179,
+    "title": "Clone a LL with random and next pointer",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "copyRandomList",
+    "parameterTypes": [
+      "Node"
+    ],
+    "returnType": "Node",
+    "outputMode": "return",
+    "helpers": [
+      "Node_Random"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified",
+    "note": "Input and expectedOutput use [val, randomIndex] pairs."
+  },
+  "180": {
+    "problemSheetOrder": 180,
+    "title": "Recursive Implementation of atoi()",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "myAtoi",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 7,
+    "classificationStatus": "verified"
+  },
+  "181": {
+    "problemSheetOrder": 181,
+    "title": "Pow(x, n)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "myPow",
+    "parameterTypes": [
+      "double",
+      "int"
+    ],
+    "returnType": "double",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "182": {
+    "problemSheetOrder": 182,
+    "title": "Count Good Numbers",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countGoodNumbers",
+    "parameterTypes": [
+      "long"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "183": {
+    "problemSheetOrder": 183,
+    "title": "Sort a stack using recursion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sortStack",
+    "parameterTypes": [
+      "Stack<Integer>"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "184": {
+    "problemSheetOrder": 184,
+    "title": "Reverse a Stack",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "reverseStack",
+    "parameterTypes": [
+      "Stack<Integer>"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "185": {
+    "problemSheetOrder": 185,
+    "title": "Generate Binary Strings Without Consecutive 1s",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "generateBinaryStrings",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "String[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "186": {
+    "problemSheetOrder": 186,
+    "title": "Generate Parentheses",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "generateParenthesis",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "String[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "187": {
+    "problemSheetOrder": 187,
+    "title": "Power Set",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "powerSet",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "188": {
+    "problemSheetOrder": 188,
+    "title": "Learn All Patterns of Subsequences (Theory)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "subsequences",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "189": {
+    "problemSheetOrder": 189,
+    "title": "Count all subsequences with sum K",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countSubsequences",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "190": {
+    "problemSheetOrder": 190,
+    "title": "Check if there exists a subsequence with sum K",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "hasSubsequenceSum",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "191": {
+    "problemSheetOrder": 191,
+    "title": "Combination Sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "combinationSum",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "192": {
+    "problemSheetOrder": 192,
+    "title": "Combination Sum II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "combinationSum2",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "193": {
+    "problemSheetOrder": 193,
+    "title": "Subsets I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "subsetSums",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "194": {
+    "problemSheetOrder": 194,
+    "title": "Subsets II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "subsetsWithDup",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "195": {
+    "problemSheetOrder": 195,
+    "title": "Combination Sum III",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "combinationSum3",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "196": {
+    "problemSheetOrder": 196,
+    "title": "Letter Combinations of a Phone Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "letterCombinations",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "197": {
+    "problemSheetOrder": 197,
+    "title": "Palindrome partitioning",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "partition",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "198": {
+    "problemSheetOrder": 198,
+    "title": "Word Search",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "exist",
+    "parameterTypes": [
+      "char[][]",
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "199": {
+    "problemSheetOrder": 199,
+    "title": "N Queen",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "solveNQueens",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "String[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "200": {
+    "problemSheetOrder": 200,
+    "title": "Rat in a Maze",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findPaths",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "String[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "201": {
+    "problemSheetOrder": 201,
+    "title": "Word Break",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "wordBreak",
+    "parameterTypes": [
+      "String",
+      "String[]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "202": {
+    "problemSheetOrder": 202,
+    "title": "M Coloring Problem",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "graphColoring",
+    "parameterTypes": [
+      "int[][]",
+      "int",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "203": {
+    "problemSheetOrder": 203,
+    "title": "Sudoku Solver",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "solveSudoku",
+    "parameterTypes": [
+      "char[][]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 2,
+    "classificationStatus": "verified"
+  },
+  "204": {
+    "problemSheetOrder": 204,
+    "title": "Expression Add Operators",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "addOperators",
+    "parameterTypes": [
+      "String",
+      "int"
+    ],
+    "returnType": "String[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "206": {
+    "problemSheetOrder": 206,
+    "title": "Check if the i-th bit is Set or Not",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isBitSet",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "207": {
+    "problemSheetOrder": 207,
+    "title": "Check if a Number is Odd or Not",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isOdd",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "208": {
+    "problemSheetOrder": 208,
+    "title": "Check if a Number is Power of 2 or Not",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isPowerOfTwo",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "209": {
+    "problemSheetOrder": 209,
+    "title": "Count the Number of Set Bits",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countSetBits",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "210": {
+    "problemSheetOrder": 210,
+    "title": "Set/Unset the rightmost unset bit",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "setRightmostUnsetBit",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "211": {
+    "problemSheetOrder": 211,
+    "title": "Swap Two Numbers",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "swapNumbers",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "212": {
+    "problemSheetOrder": 212,
+    "title": "Divide two numbers without multiplication and division",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "divide",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "213": {
+    "problemSheetOrder": 213,
+    "title": "Minimum Bit Flips to Convert Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minBitFlips",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "214": {
+    "problemSheetOrder": 214,
+    "title": "Single Number - I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "singleNumber",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "215": {
+    "problemSheetOrder": 215,
+    "title": "Power Set Bit Manipulation",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "subsets",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "216": {
+    "problemSheetOrder": 216,
+    "title": "XOR of numbers in a given range",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rangeXor",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "217": {
+    "problemSheetOrder": 217,
+    "title": "Single Number - III",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "singleNumberThree",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "218": {
+    "problemSheetOrder": 218,
+    "title": "Print Prime Factors of a Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "primeFactors",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "219": {
+    "problemSheetOrder": 219,
+    "title": "Divisors of a Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "getDivisors",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "220": {
+    "problemSheetOrder": 220,
+    "title": "Count primes in range L to R",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countPrimes",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "221": {
+    "problemSheetOrder": 221,
+    "title": "Prime factorisation of a Number",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "primeFactorisation",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "222": {
+    "problemSheetOrder": 222,
+    "title": "Pow(x,n)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "myPow",
+    "parameterTypes": [
+      "double",
+      "int"
+    ],
+    "returnType": "double",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "223": {
+    "problemSheetOrder": 223,
+    "title": "Implement Stack using Arrays",
+    "kind": "design",
+    "className": "ArrayStack",
+    "constructorParams": [],
+    "operations": {
+      "push": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "pop": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "top": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "size": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "isEmpty": {
+        "parameterTypes": [],
+        "returnType": "boolean"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "224": {
+    "problemSheetOrder": 224,
+    "title": "Implement Queue using Arrays",
+    "kind": "design",
+    "className": "ArrayQueue",
+    "constructorParams": [],
+    "operations": {
+      "push": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "pop": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "peek": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "size": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "isEmpty": {
+        "parameterTypes": [],
+        "returnType": "boolean"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "225": {
+    "problemSheetOrder": 225,
+    "title": "Implement Stack using Queue",
+    "kind": "design",
+    "className": "MyStack",
+    "constructorParams": [],
+    "operations": {
+      "push": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "pop": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "top": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "empty": {
+        "parameterTypes": [],
+        "returnType": "boolean"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "226": {
+    "problemSheetOrder": 226,
+    "title": "Implement Queue using Stack",
+    "kind": "design",
+    "className": "MyQueue",
+    "constructorParams": [],
+    "operations": {
+      "push": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "pop": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "peek": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "empty": {
+        "parameterTypes": [],
+        "returnType": "boolean"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "227": {
+    "problemSheetOrder": 227,
+    "title": "Implement stack using Linkedlist",
+    "kind": "design",
+    "className": "LinkedListStack",
+    "constructorParams": [],
+    "operations": {
+      "push": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "pop": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "top": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "size": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "isEmpty": {
+        "parameterTypes": [],
+        "returnType": "boolean"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "228": {
+    "problemSheetOrder": 228,
+    "title": "Implement queue using Linkedlist",
+    "kind": "design",
+    "className": "LinkedListQueue",
+    "constructorParams": [],
+    "operations": {
+      "push": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "pop": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "peek": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "size": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "isEmpty": {
+        "parameterTypes": [],
+        "returnType": "boolean"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "229": {
+    "problemSheetOrder": 229,
+    "title": "Balanced Paranthesis",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isValid",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "230": {
+    "problemSheetOrder": 230,
+    "title": "Implement Min Stack",
+    "kind": "design",
+    "className": "MinStack",
+    "constructorParams": [],
+    "operations": {
+      "push": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "pop": {
+        "parameterTypes": [],
+        "returnType": "void"
+      },
+      "top": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "getMin": {
+        "parameterTypes": [],
+        "returnType": "int"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "231": {
+    "problemSheetOrder": 231,
+    "title": "Infix to Postfix Conversion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "infixToPostfix",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "232": {
+    "problemSheetOrder": 232,
+    "title": "Prefix to Infix Conversion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "prefixToInfix",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "233": {
+    "problemSheetOrder": 233,
+    "title": "Prefix to Postfix Conversion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "prefixToPostfix",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "234": {
+    "problemSheetOrder": 234,
+    "title": "Postfix to Prefix Conversion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "postfixToPrefix",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "235": {
+    "problemSheetOrder": 235,
+    "title": "Postfix to Infix Conversion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "postfixToInfix",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "236": {
+    "problemSheetOrder": 236,
+    "title": "Infix to Prefix Conversion",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "infixToPrefix",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "237": {
+    "problemSheetOrder": 237,
+    "title": "Next Greater Element",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "nextGreaterElement",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "238": {
+    "problemSheetOrder": 238,
+    "title": "Next Greater Element - 2",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "nextGreaterElements",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "239": {
+    "problemSheetOrder": 239,
+    "title": "Next Smaller Element",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "nextSmallerElements",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "240": {
+    "problemSheetOrder": 240,
+    "title": "Number of Greater Elements to the Right",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countGreaterToRight",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "241": {
+    "problemSheetOrder": 241,
+    "title": "Trapping Rainwater",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "trap",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "242": {
+    "problemSheetOrder": 242,
+    "title": "Sum of Subarray Minimums",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sumSubarrayMins",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "243": {
+    "problemSheetOrder": 243,
+    "title": "Asteroid Collision",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "asteroidCollision",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "244": {
+    "problemSheetOrder": 244,
+    "title": "Sum of Subarray Ranges",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "subArrayRanges",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "long",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "245": {
+    "problemSheetOrder": 245,
+    "title": "Remove K Digits",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "removeKdigits",
+    "parameterTypes": [
+      "String",
+      "int"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "246": {
+    "problemSheetOrder": 246,
+    "title": "Largest rectangle in a histogram",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "largestRectangleArea",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "247": {
+    "problemSheetOrder": 247,
+    "title": "Maximum Rectangles",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maximalRectangle",
+    "parameterTypes": [
+      "char[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "248": {
+    "problemSheetOrder": 248,
+    "title": "Sliding Window Maximum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxSlidingWindow",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "249": {
+    "problemSheetOrder": 249,
+    "title": "Stock span problem",
+    "kind": "design",
+    "className": "StockSpanner",
+    "constructorParams": [],
+    "operations": {
+      "next": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "int"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "250": {
+    "problemSheetOrder": 250,
+    "title": "Celebrity Problem",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findCelebrity",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "251": {
+    "problemSheetOrder": 251,
+    "title": "LRU Cache",
+    "kind": "design",
+    "className": "LRUCache",
+    "constructorParams": [
+      "int"
+    ],
+    "operations": {
+      "get": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "int"
+      },
+      "put": {
+        "parameterTypes": [
+          "int",
+          "int"
+        ],
+        "returnType": "void"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "252": {
+    "problemSheetOrder": 252,
+    "title": "LFU Cache",
+    "kind": "design",
+    "className": "LFUCache",
+    "constructorParams": [
+      "int"
+    ],
+    "operations": {
+      "get": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "int"
+      },
+      "put": {
+        "parameterTypes": [
+          "int",
+          "int"
+        ],
+        "returnType": "void"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "253": {
+    "problemSheetOrder": 253,
+    "title": "Longest Substring Without Repeating Characters",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lengthOfLongestSubstring",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "254": {
+    "problemSheetOrder": 254,
+    "title": "Max Consecutive Ones III",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestOnes",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "255": {
+    "problemSheetOrder": 255,
+    "title": "Fruit Into Baskets",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "totalFruit",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "256": {
+    "problemSheetOrder": 256,
+    "title": "Longest Repeating Character Replacement",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "characterReplacement",
+    "parameterTypes": [
+      "String",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "257": {
+    "problemSheetOrder": 257,
+    "title": "Binary Subarrays With Sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "numSubarraysWithSum",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "258": {
+    "problemSheetOrder": 258,
+    "title": "Count number of Nice subarrays",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "numberOfSubarrays",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "259": {
+    "problemSheetOrder": 259,
+    "title": "Number of Substrings Containing All Three Characters",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "numberOfSubstrings",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "260": {
+    "problemSheetOrder": 260,
+    "title": "Maximum Points You Can Obtain from Cards",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxScore",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "261": {
+    "problemSheetOrder": 261,
+    "title": "Longest Substring With At Most K Distinct Characters",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lengthOfLongestSubstringKDistinct",
+    "parameterTypes": [
+      "String",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "262": {
+    "problemSheetOrder": 262,
+    "title": "Subarrays with K Different Integers",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "subarraysWithKDistinct",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "263": {
+    "problemSheetOrder": 263,
+    "title": "Minimum Window Substring",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minWindow",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "264": {
+    "problemSheetOrder": 264,
+    "title": "Minimum Window Subsequence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minWindow",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "265": {
+    "problemSheetOrder": 265,
+    "title": "Kth smallest element in an array [use priority queue]",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "kthSmallest",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "267": {
+    "problemSheetOrder": 267,
+    "title": "Implement Min Heap",
+    "kind": "design",
+    "className": "MinHeap",
+    "constructorParams": [],
+    "operations": {
+      "insert": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "extractMin": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "getMin": {
+        "parameterTypes": [],
+        "returnType": "int"
+      },
+      "size": {
+        "parameterTypes": [],
+        "returnType": "int"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "268": {
+    "problemSheetOrder": 268,
+    "title": "Check if an array represents a min heap",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isMinHeap",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "269": {
+    "problemSheetOrder": 269,
+    "title": "Convert Min Heap to Max Heap",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minToMaxHeap",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "270": {
+    "problemSheetOrder": 270,
+    "title": "K-th Largest element in an array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findKthLargest",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "271": {
+    "problemSheetOrder": 271,
+    "title": "Sort K sorted array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "sortKSorted",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "272": {
+    "problemSheetOrder": 272,
+    "title": "Merge K sorted Lists",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "mergeKLists",
+    "parameterTypes": [
+      "ListNode[]"
+    ],
+    "returnType": "ListNode",
+    "outputMode": "return",
+    "helpers": [
+      "ListNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "273": {
+    "problemSheetOrder": 273,
+    "title": "Replace Elements by Their Rank",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "arrayRankTransform",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "274": {
+    "problemSheetOrder": 274,
+    "title": "Task Scheduler",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "leastInterval",
+    "parameterTypes": [
+      "char[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "275": {
+    "problemSheetOrder": 275,
+    "title": "Hand of Straights",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isNStraightHand",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "276": {
+    "problemSheetOrder": 276,
+    "title": "Design Twitter",
+    "kind": "design",
+    "className": "Twitter",
+    "constructorParams": [],
+    "operations": {
+      "postTweet": {
+        "parameterTypes": [
+          "int",
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "getNewsFeed": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "int[]"
+      },
+      "follow": {
+        "parameterTypes": [
+          "int",
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "unfollow": {
+        "parameterTypes": [
+          "int",
+          "int"
+        ],
+        "returnType": "void"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "277": {
+    "problemSheetOrder": 277,
+    "title": "Minimum Cost to Connect Sticks",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "connectSticks",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "278": {
+    "problemSheetOrder": 278,
+    "title": "Kth largest element in a stream of running integers",
+    "kind": "design",
+    "className": "KthLargest",
+    "constructorParams": [
+      "int",
+      "int[]"
+    ],
+    "operations": {
+      "add": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "int"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "279": {
+    "problemSheetOrder": 279,
+    "title": "Maximum Sum Combination",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxCombinations",
+    "parameterTypes": [
+      "int[]",
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "280": {
+    "problemSheetOrder": 280,
+    "title": "Find Median from Data Stream",
+    "kind": "design",
+    "className": "MedianFinder",
+    "constructorParams": [],
+    "operations": {
+      "addNum": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "void"
+      },
+      "findMedian": {
+        "parameterTypes": [],
+        "returnType": "double"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "281": {
+    "problemSheetOrder": 281,
+    "title": "Top K Frequent Elements",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "topKFrequent",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "282": {
+    "problemSheetOrder": 282,
+    "title": "Assign Cookies",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findContentChildren",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "283": {
+    "problemSheetOrder": 283,
+    "title": "Fractional Knapsack",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "fractionalKnapsack",
+    "parameterTypes": [
+      "int[]",
+      "int[]",
+      "int"
+    ],
+    "returnType": "double",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "284": {
+    "problemSheetOrder": 284,
+    "title": "Lemonade Change",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lemonadeChange",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "285": {
+    "problemSheetOrder": 285,
+    "title": "Valid Paranthesis Checker",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "checkValidString",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "286": {
+    "problemSheetOrder": 286,
+    "title": "N meetings in one room",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxMeetings",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "287": {
+    "problemSheetOrder": 287,
+    "title": "Jump Game - I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "canJump",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "288": {
+    "problemSheetOrder": 288,
+    "title": "Jump Game II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "jump",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "289": {
+    "problemSheetOrder": 289,
+    "title": "Minimum number of platforms required for a railway",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findPlatform",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "290": {
+    "problemSheetOrder": 290,
+    "title": "Job sequencing Problem",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "jobScheduling",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "291": {
+    "problemSheetOrder": 291,
+    "title": "Candy",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "candy",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "292": {
+    "problemSheetOrder": 292,
+    "title": "Shortest Job First",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "averageWaitingTime",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "double",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "293": {
+    "problemSheetOrder": 293,
+    "title": "Program for Least Recently Used (LRU) Page Replacement Algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "pageFaults",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "294": {
+    "problemSheetOrder": 294,
+    "title": "Insert Interval",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "insert",
+    "parameterTypes": [
+      "int[][]",
+      "int[]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "295": {
+    "problemSheetOrder": 295,
+    "title": "Merge Intervals",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "merge",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "296": {
+    "problemSheetOrder": 296,
+    "title": "Non-overlapping Intervals",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "eraseOverlapIntervals",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "299": {
+    "problemSheetOrder": 299,
+    "title": "Pre, Post, Inorder in one traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "allTraversals",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "300": {
+    "problemSheetOrder": 300,
+    "title": "Preorder Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "preorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "301": {
+    "problemSheetOrder": 301,
+    "title": "Inorder Traversal of Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "inorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "302": {
+    "problemSheetOrder": 302,
+    "title": "Postorder Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "postorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "303": {
+    "problemSheetOrder": 303,
+    "title": "Level Order Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "levelOrder",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "304": {
+    "problemSheetOrder": 304,
+    "title": "Iterative Preorder Traversal of Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "preorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "305": {
+    "problemSheetOrder": 305,
+    "title": "Iterative Inorder Traversal of Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "inorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "306": {
+    "problemSheetOrder": 306,
+    "title": "Post-order Traversal of Binary Tree using 2 stack",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "postorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "307": {
+    "problemSheetOrder": 307,
+    "title": "Post-order Traversal of Binary Tree using 1 stack",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "postorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "308": {
+    "problemSheetOrder": 308,
+    "title": "Preorder, Inorder, and Postorder Traversal in one Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "allTraversals",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "309": {
+    "problemSheetOrder": 309,
+    "title": "Maximum Depth in BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxDepth",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "310": {
+    "problemSheetOrder": 310,
+    "title": "Check for balanced binary tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isBalanced",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "311": {
+    "problemSheetOrder": 311,
+    "title": "Diameter of Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "diameterOfBinaryTree",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "312": {
+    "problemSheetOrder": 312,
+    "title": "Maximum path sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxPathSum",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "313": {
+    "problemSheetOrder": 313,
+    "title": "Check if two trees are identical or not",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isSameTree",
+    "parameterTypes": [
+      "TreeNode",
+      "TreeNode"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "314": {
+    "problemSheetOrder": 314,
+    "title": "Zig Zag or Spiral Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "zigzagLevelOrder",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "315": {
+    "problemSheetOrder": 315,
+    "title": "Boundary Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "boundaryOfBinaryTree",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "316": {
+    "problemSheetOrder": 316,
+    "title": "Vertical Order Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "verticalTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "317": {
+    "problemSheetOrder": 317,
+    "title": "Top View of BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "topView",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "318": {
+    "problemSheetOrder": 318,
+    "title": "Bottom view of BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "bottomView",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "319": {
+    "problemSheetOrder": 319,
+    "title": "Right/Left View of Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rightSideView",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "320": {
+    "problemSheetOrder": 320,
+    "title": "Symmetric Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isSymmetric",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "321": {
+    "problemSheetOrder": 321,
+    "title": "Print root to leaf path in BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rootToLeafPaths",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "322": {
+    "problemSheetOrder": 322,
+    "title": "LCA in BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lowestCommonAncestor",
+    "parameterTypes": [
+      "TreeNode",
+      "TreeNode",
+      "TreeNode"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified",
+    "note": "Input provides [tree], pVal, qVal; expectedOutput is returned LCA node val."
+  },
+  "323": {
+    "problemSheetOrder": 323,
+    "title": "Maximum Width of BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "widthOfBinaryTree",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "324": {
+    "problemSheetOrder": 324,
+    "title": "Children Sum Property in Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "changeTree",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "325": {
+    "problemSheetOrder": 325,
+    "title": "Print all nodes at a distance of K in BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "distanceK",
+    "parameterTypes": [
+      "TreeNode",
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified",
+    "note": "Input provides [tree], targetVal, k; target parameter receives scalar node value."
+  },
+  "326": {
+    "problemSheetOrder": 326,
+    "title": "Minimum time taken to burn the BT from a given Node",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "timeToBurn",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "327": {
+    "problemSheetOrder": 327,
+    "title": "Count total nodes in a complete BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countNodes",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "328": {
+    "problemSheetOrder": 328,
+    "title": "Requirements needed to construct a unique BT",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "canConstructUnique",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "329": {
+    "problemSheetOrder": 329,
+    "title": "Construct a BT from Preorder and Inorder",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "buildTree",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "330": {
+    "problemSheetOrder": 330,
+    "title": "Construct the Binary Tree from Postorder and Inorder Traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "buildTree",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "331": {
+    "problemSheetOrder": 331,
+    "title": "Serialize and De-serialize BT",
+    "kind": "codec",
+    "className": "Codec",
+    "outputMode": "codec",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "332": {
+    "problemSheetOrder": 332,
+    "title": "Morris Preorder Traversal of a Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "preorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "333": {
+    "problemSheetOrder": 333,
+    "title": "Morris Inorder Traversal of a Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "inorderTraversal",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "334": {
+    "problemSheetOrder": 334,
+    "title": "Flatten Binary Tree to Linked List",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "flatten",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "336": {
+    "problemSheetOrder": 336,
+    "title": "Search in a Binary Search Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "searchBST",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "337": {
+    "problemSheetOrder": 337,
+    "title": "Find Min/Max in BST",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findMinMax",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "338": {
+    "problemSheetOrder": 338,
+    "title": "Floor and Ceil in a BST",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "floorAndCeil",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "339": {
+    "problemSheetOrder": 339,
+    "title": "Floor in a Binary Search Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "floorInBST",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "340": {
+    "problemSheetOrder": 340,
+    "title": "Insert a given node in BST",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "insertIntoBST",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "341": {
+    "problemSheetOrder": 341,
+    "title": "Delete a node in BST",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "deleteNode",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "342": {
+    "problemSheetOrder": 342,
+    "title": "Kth Smallest and Largest element in BST",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "kthSmallestAndLargest",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "343": {
+    "problemSheetOrder": 343,
+    "title": "Check if a tree is a BST or not",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isValidBST",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "344": {
+    "problemSheetOrder": 344,
+    "title": "LCA in BST",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lowestCommonAncestor",
+    "parameterTypes": [
+      "TreeNode",
+      "TreeNode",
+      "TreeNode"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified",
+    "note": "Input provides [bst], pVal, qVal; expectedOutput is returned LCA node val."
+  },
+  "345": {
+    "problemSheetOrder": 345,
+    "title": "Construct a BST from a preorder traversal",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "bstFromPreorder",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "TreeNode",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "346": {
+    "problemSheetOrder": 346,
+    "title": "Inorder Successor/Predecessor in BST",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "successorPredecessor",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "347": {
+    "problemSheetOrder": 347,
+    "title": "Merge 2 BST's",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "mergeBSTs",
+    "parameterTypes": [
+      "TreeNode",
+      "TreeNode"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "348": {
+    "problemSheetOrder": 348,
+    "title": "Two Sum In BST | Check if there exists a pair with Sum K",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findTarget",
+    "parameterTypes": [
+      "TreeNode",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "349": {
+    "problemSheetOrder": 349,
+    "title": "Correct BST with two nodes swapped",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "recoverTree",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "350": {
+    "problemSheetOrder": 350,
+    "title": "Largest BST in Binary Tree",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "largestBST",
+    "parameterTypes": [
+      "TreeNode"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [
+      "TreeNode"
+    ],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "352": {
+    "problemSheetOrder": 352,
+    "title": "Graph Representation | C++",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "buildGraph",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "353": {
+    "problemSheetOrder": 353,
+    "title": "Graph Representation | Java",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "buildGraph",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "354": {
+    "problemSheetOrder": 354,
+    "title": "Connected Components",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countComponents",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "355": {
+    "problemSheetOrder": 355,
+    "title": "Traversal Techniques",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "bfsOfGraph",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "356": {
+    "problemSheetOrder": 356,
+    "title": "DFS",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "dfsOfGraph",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "357": {
+    "problemSheetOrder": 357,
+    "title": "Number of provinces",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findCircleNum",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "358": {
+    "problemSheetOrder": 358,
+    "title": "Connected Components Problem in Matrix",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countRegions",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "359": {
+    "problemSheetOrder": 359,
+    "title": "Rotten Oranges",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "orangesRotting",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "360": {
+    "problemSheetOrder": 360,
+    "title": "Flood fill algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "floodFill",
+    "parameterTypes": [
+      "int[][]",
+      "int",
+      "int",
+      "int"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "361": {
+    "problemSheetOrder": 361,
+    "title": "Cycle Detection in Undirected Graph (bfs)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isCycle",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "362": {
+    "problemSheetOrder": 362,
+    "title": "Detect a cycle in an undirected graph",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isCycle",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "363": {
+    "problemSheetOrder": 363,
+    "title": "Distance of nearest cell having one",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "updateMatrix",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "364": {
+    "problemSheetOrder": 364,
+    "title": "Surrounded Regions",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "solve",
+    "parameterTypes": [
+      "char[][]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "365": {
+    "problemSheetOrder": 365,
+    "title": "Number of enclaves",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "numEnclaves",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "366": {
+    "problemSheetOrder": 366,
+    "title": "Word ladder I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "ladderLength",
+    "parameterTypes": [
+      "String",
+      "String",
+      "String[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "367": {
+    "problemSheetOrder": 367,
+    "title": "Word ladder II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findLadders",
+    "parameterTypes": [
+      "String",
+      "String",
+      "String[]"
+    ],
+    "returnType": "String[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "368": {
+    "problemSheetOrder": 368,
+    "title": "Number of islands",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "numIslands",
+    "parameterTypes": [
+      "char[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "369": {
+    "problemSheetOrder": 369,
+    "title": "Bipartite Graph (DFS)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isBipartite",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "370": {
+    "problemSheetOrder": 370,
+    "title": "Cycle Detection in Directed Graph (DFS)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isCyclic",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "371": {
+    "problemSheetOrder": 371,
+    "title": "Topo Sort",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "topoSort",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "372": {
+    "problemSheetOrder": 372,
+    "title": "Topological sort or Kahn's algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "topoSort",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "373": {
+    "problemSheetOrder": 373,
+    "title": "Detect a cycle in a directed graph",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isCyclic",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "374": {
+    "problemSheetOrder": 374,
+    "title": "Course Schedule I",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "canFinish",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "375": {
+    "problemSheetOrder": 375,
+    "title": "Course Schedule II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findOrder",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "376": {
+    "problemSheetOrder": 376,
+    "title": "Find eventual safe states",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "eventualSafeNodes",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "377": {
+    "problemSheetOrder": 377,
+    "title": "Alien Dictionary",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "alienOrder",
+    "parameterTypes": [
+      "String[]"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "378": {
+    "problemSheetOrder": 378,
+    "title": "Shortest path in undirected graph with unit weights",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "shortestPath",
+    "parameterTypes": [
+      "int",
+      "int[][]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "379": {
+    "problemSheetOrder": 379,
+    "title": "Shortest path in DAG",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "shortestPathDAG",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "380": {
+    "problemSheetOrder": 380,
+    "title": "Djisktra's Algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "dijkstra",
+    "parameterTypes": [
+      "int",
+      "int[][]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "382": {
+    "problemSheetOrder": 382,
+    "title": "Shortest Distance in a Binary Maze",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "shortestPathBinaryMatrix",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "383": {
+    "problemSheetOrder": 383,
+    "title": "Path with minimum effort",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minimumEffortPath",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "384": {
+    "problemSheetOrder": 384,
+    "title": "Cheapest flight within K stops",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findCheapestPrice",
+    "parameterTypes": [
+      "int",
+      "int[][]",
+      "int",
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "385": {
+    "problemSheetOrder": 385,
+    "title": "Network Delay Time",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "networkDelayTime",
+    "parameterTypes": [
+      "int[][]",
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "386": {
+    "problemSheetOrder": 386,
+    "title": "Number of ways to arrive at destination",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countPaths",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "387": {
+    "problemSheetOrder": 387,
+    "title": "Minimum multiplications to reach end",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minimumMultiplications",
+    "parameterTypes": [
+      "int[]",
+      "int",
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "388": {
+    "problemSheetOrder": 388,
+    "title": "Bellman Ford Algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "bellmanFord",
+    "parameterTypes": [
+      "int",
+      "int[][]",
+      "int"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "389": {
+    "problemSheetOrder": 389,
+    "title": "Floyd warshall algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "floydWarshall",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "void",
+    "outputMode": "mutate_arg_0",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "390": {
+    "problemSheetOrder": 390,
+    "title": "Find the city with the smallest number of neighbors",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findTheCity",
+    "parameterTypes": [
+      "int",
+      "int[][]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "392": {
+    "problemSheetOrder": 392,
+    "title": "Prim's Algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "primsMST",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "393": {
+    "problemSheetOrder": 393,
+    "title": "Disjoint Set",
+    "kind": "design",
+    "className": "DisjointSet",
+    "constructorParams": [
+      "int"
+    ],
+    "operations": {
+      "find": {
+        "parameterTypes": [
+          "int"
+        ],
+        "returnType": "int"
+      },
+      "unite": {
+        "parameterTypes": [
+          "int",
+          "int"
+        ],
+        "returnType": "void"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "394": {
+    "problemSheetOrder": 394,
+    "title": "Find the MST weight",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "spanningTreeWeight",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "395": {
+    "problemSheetOrder": 395,
+    "title": "Number of operations to make network connected",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "makeConnected",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "396": {
+    "problemSheetOrder": 396,
+    "title": "Most stones removed with same row or column",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "removeStones",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "397": {
+    "problemSheetOrder": 397,
+    "title": "Accounts merge",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "accountsMerge",
+    "parameterTypes": [
+      "String[][]"
+    ],
+    "returnType": "String[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "398": {
+    "problemSheetOrder": 398,
+    "title": "Number of islands II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "numIslands2",
+    "parameterTypes": [
+      "int",
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "399": {
+    "problemSheetOrder": 399,
+    "title": "Making a large island",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "largestIsland",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "400": {
+    "problemSheetOrder": 400,
+    "title": "Swim in Rising Water",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "swimInWater",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "401": {
+    "problemSheetOrder": 401,
+    "title": "Bridges in graph",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "criticalConnections",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int[][]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "402": {
+    "problemSheetOrder": 402,
+    "title": "Articulation point in graph",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "articulationPoints",
+    "parameterTypes": [
+      "int",
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "403": {
+    "problemSheetOrder": 403,
+    "title": "Kosaraju's algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "kosaraju",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "405": {
+    "problemSheetOrder": 405,
+    "title": "Climbing stairs",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "climbStairs",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "406": {
+    "problemSheetOrder": 406,
+    "title": "Frog Jump",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "frogJump",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "407": {
+    "problemSheetOrder": 407,
+    "title": "Frog jump with K distances",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "frogJumpK",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "408": {
+    "problemSheetOrder": 408,
+    "title": "Maximum sum of non adjacent elements",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rob",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "409": {
+    "problemSheetOrder": 409,
+    "title": "House robber",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rob",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "410": {
+    "problemSheetOrder": 410,
+    "title": "Ninja's training",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "ninjaTraining",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "411": {
+    "problemSheetOrder": 411,
+    "title": "Grid Unique Paths : DP on Grids (DP8)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "uniquePaths",
+    "parameterTypes": [
+      "int",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "412": {
+    "problemSheetOrder": 412,
+    "title": "Unique paths II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "uniquePathsWithObstacles",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "413": {
+    "problemSheetOrder": 413,
+    "title": "Minimum Falling Path Sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minPathSum",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "414": {
+    "problemSheetOrder": 414,
+    "title": "Triangle",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minimumTotal",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "415": {
+    "problemSheetOrder": 415,
+    "title": "Ninja and his Friends",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxChocolates",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "416": {
+    "problemSheetOrder": 416,
+    "title": "Subset sum equal to target (DP- 14)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isSubsetSum",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "417": {
+    "problemSheetOrder": 417,
+    "title": "Partition equal subset sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "canPartition",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "418": {
+    "problemSheetOrder": 418,
+    "title": "Partition a set into two subsets with minimum absolute sum difference",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minimumDifference",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "419": {
+    "problemSheetOrder": 419,
+    "title": "Count subsets with sum K",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countSubsets",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "420": {
+    "problemSheetOrder": 420,
+    "title": "Count partitions with given difference",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countPartitions",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "421": {
+    "problemSheetOrder": 421,
+    "title": "Assign Cookies",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findContentChildren",
+    "parameterTypes": [
+      "int[]",
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "422": {
+    "problemSheetOrder": 422,
+    "title": "Minimum Coins (DP - 20)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "coinChange",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "423": {
+    "problemSheetOrder": 423,
+    "title": "Target sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findTargetSumWays",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "424": {
+    "problemSheetOrder": 424,
+    "title": "Coin Change 2 (DP - 22)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "change",
+    "parameterTypes": [
+      "int",
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "425": {
+    "problemSheetOrder": 425,
+    "title": "Unbounded knapsack",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "unboundedKnapsack",
+    "parameterTypes": [
+      "int[]",
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "426": {
+    "problemSheetOrder": 426,
+    "title": "Rod Cutting Problem | (DP - 24)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "cutRod",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "427": {
+    "problemSheetOrder": 427,
+    "title": "Longest common subsequence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestCommonSubsequence",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "428": {
+    "problemSheetOrder": 428,
+    "title": "Print Longest Common Subsequence | (DP - 26)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "printLCS",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "429": {
+    "problemSheetOrder": 429,
+    "title": "Longest common substring",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestCommonSubstring",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "430": {
+    "problemSheetOrder": 430,
+    "title": "Longest palindromic subsequence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestPalindromeSubseq",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "431": {
+    "problemSheetOrder": 431,
+    "title": "Minimum insertions to make string palindrome | DP-29",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minInsertions",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "432": {
+    "problemSheetOrder": 432,
+    "title": "Minimum insertions or deletions to convert string A to B",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minDistance",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "433": {
+    "problemSheetOrder": 433,
+    "title": "Shortest common supersequence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "shortestCommonSupersequence",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "434": {
+    "problemSheetOrder": 434,
+    "title": "Distinct subsequences",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "numDistinct",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "435": {
+    "problemSheetOrder": 435,
+    "title": "Edit distance",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minDistance",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "436": {
+    "problemSheetOrder": 436,
+    "title": "Wildcard matching",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "isMatch",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "boolean",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "437": {
+    "problemSheetOrder": 437,
+    "title": "Best time to buy and sell stock",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProfit",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "438": {
+    "problemSheetOrder": 438,
+    "title": "Best time to buy and sell stock II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProfit",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "439": {
+    "problemSheetOrder": 439,
+    "title": "Best time to buy and sell stock III",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProfit",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "440": {
+    "problemSheetOrder": 440,
+    "title": "Best time to buy and sell stock IV",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProfit",
+    "parameterTypes": [
+      "int",
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "441": {
+    "problemSheetOrder": 441,
+    "title": "Best Time to Buy and Sell Stock with Cooldown",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProfit",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "442": {
+    "problemSheetOrder": 442,
+    "title": "Best time to buy and sell stock with transaction fees",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxProfit",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "443": {
+    "problemSheetOrder": 443,
+    "title": "Longest Increasing Subsequence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lengthOfLIS",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "444": {
+    "problemSheetOrder": 444,
+    "title": "Print Longest Increasing Subsequence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "printLIS",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "445": {
+    "problemSheetOrder": 445,
+    "title": "Longest Increasing Subsequence |(DP-43)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "lengthOfLIS",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "446": {
+    "problemSheetOrder": 446,
+    "title": "Largest Divisible Subset",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "largestDivisibleSubset",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "447": {
+    "problemSheetOrder": 447,
+    "title": "Longest String Chain",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestStrChain",
+    "parameterTypes": [
+      "String[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "448": {
+    "problemSheetOrder": 448,
+    "title": "Longest Bitonic Subsequence",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestBitonicSequence",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "449": {
+    "problemSheetOrder": 449,
+    "title": "Number of Longest Increasing Subsequences",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findNumberOfLIS",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "450": {
+    "problemSheetOrder": 450,
+    "title": "Matrix chain multiplication",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "matrixMultiplication",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "451": {
+    "problemSheetOrder": 451,
+    "title": "Matrix Chain Multiplication | Bottom-Up|(DP-49)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "matrixMultiplication",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "452": {
+    "problemSheetOrder": 452,
+    "title": "Minimum cost to cut the stick",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minCost",
+    "parameterTypes": [
+      "int",
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "453": {
+    "problemSheetOrder": 453,
+    "title": "Burst balloons",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxCoins",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "454": {
+    "problemSheetOrder": 454,
+    "title": "Different Ways to Evaluate a Boolean Expression",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countWays",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "455": {
+    "problemSheetOrder": 455,
+    "title": "Palindrome partitioning II",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minCut",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "456": {
+    "problemSheetOrder": 456,
+    "title": "Partition Array for Maximum Sum",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maxSumAfterPartitioning",
+    "parameterTypes": [
+      "int[]",
+      "int"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "457": {
+    "problemSheetOrder": 457,
+    "title": "Maximum Rectangle Area with all 1's|(DP-55)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maximalRectangle",
+    "parameterTypes": [
+      "char[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "458": {
+    "problemSheetOrder": 458,
+    "title": "Count Square Submatrices with All Ones|(DP-56)",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countSquares",
+    "parameterTypes": [
+      "int[][]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "459": {
+    "problemSheetOrder": 459,
+    "title": "Trie Implementation and Operations",
+    "kind": "design",
+    "className": "Trie",
+    "constructorParams": [],
+    "operations": {
+      "insert": {
+        "parameterTypes": [
+          "String"
+        ],
+        "returnType": "void"
+      },
+      "search": {
+        "parameterTypes": [
+          "String"
+        ],
+        "returnType": "boolean"
+      },
+      "startsWith": {
+        "parameterTypes": [
+          "String"
+        ],
+        "returnType": "boolean"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "460": {
+    "problemSheetOrder": 460,
+    "title": "Trie Implementation and Advanced Operations",
+    "kind": "design",
+    "className": "AdvancedTrie",
+    "constructorParams": [],
+    "operations": {
+      "insert": {
+        "parameterTypes": [
+          "String"
+        ],
+        "returnType": "void"
+      },
+      "countWordsEqualTo": {
+        "parameterTypes": [
+          "String"
+        ],
+        "returnType": "int"
+      },
+      "countWordsStartingWith": {
+        "parameterTypes": [
+          "String"
+        ],
+        "returnType": "int"
+      },
+      "erase": {
+        "parameterTypes": [
+          "String"
+        ],
+        "returnType": "void"
+      }
+    },
+    "outputMode": "design_replay",
+    "helpers": [],
+    "testCaseCount": 3,
+    "classificationStatus": "verified"
+  },
+  "461": {
+    "problemSheetOrder": 461,
+    "title": "Longest Word with All Prefixes",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestWord",
+    "parameterTypes": [
+      "String[]"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "462": {
+    "problemSheetOrder": 462,
+    "title": "Number of distinct substrings in a string",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countDistinctSubstrings",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "464": {
+    "problemSheetOrder": 464,
+    "title": "Maximum XOR of two numbers in an array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "findMaximumXOR",
+    "parameterTypes": [
+      "int[]"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "465": {
+    "problemSheetOrder": 465,
+    "title": "Maximum Xor with an element from an array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "maximizeXor",
+    "parameterTypes": [
+      "int[]",
+      "int[][]"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "466": {
+    "problemSheetOrder": 466,
+    "title": "Minimum number of bracket reversals to make an expression balanced",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "minReversals",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "467": {
+    "problemSheetOrder": 467,
+    "title": "Count and say",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countAndSay",
+    "parameterTypes": [
+      "int"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "469": {
+    "problemSheetOrder": 469,
+    "title": "Rabin Karp Algorithm",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "rabinKarp",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "470": {
+    "problemSheetOrder": 470,
+    "title": "Z function",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "zFunction",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int[]",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "471": {
+    "problemSheetOrder": 471,
+    "title": "KMP Algorithm or LPS array",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "strStr",
+    "parameterTypes": [
+      "String",
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "472": {
+    "problemSheetOrder": 472,
+    "title": "Shortest Palindrome",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "shortestPalindrome",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  },
+  "473": {
+    "problemSheetOrder": 473,
+    "title": "Longest happy prefix",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "longestPrefix",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "String",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 5,
+    "classificationStatus": "verified"
+  },
+  "474": {
+    "problemSheetOrder": 474,
+    "title": "Count Palindromic Subsequences",
+    "kind": "method",
+    "className": "Solution",
+    "methodName": "countSubstrings",
+    "parameterTypes": [
+      "String"
+    ],
+    "returnType": "int",
+    "outputMode": "return",
+    "helpers": [],
+    "testCaseCount": 4,
+    "classificationStatus": "verified"
+  }
+}

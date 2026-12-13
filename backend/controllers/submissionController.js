@@ -72,6 +72,9 @@ const createSubmission = async (req, res, next) => {
       submission,
     });
   } catch (error) {
+    if (error.code === 'UNSUPPORTED_JAVA_PROBLEM') {
+      return res.status(400).json({ success: false, message: error.message });
+    }
     if (error.message === 'No test cases found for this problem') {
       return res.status(404).json({ message: error.message });
     }

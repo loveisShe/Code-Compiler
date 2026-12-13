@@ -1,11 +1,19 @@
+const Problem = require("../models/Problem");
 const TestCase = require("../models/TestCase");
 const { executeCode } = require("./compilerService");
+const { prepareJavaSubmissionSource } = require("./javaDriverService");
 
 const normalizeOutput = (output) => {
     return (output || "").trim().replace(/\r\n/g, "\n");
 };
 
 const evaluateSubmission = async (problemId, code, language) => {
+    let executionCode = code;
+
+    if (String(language).toLowerCase() === "java") {
+        const problem = await Problem.findById(problemId).select("sheetOrder").lean();
+        executionCode = prepareJavaSubmissionSource(code, problem);
+    }
 
     const testCases = await TestCase.find({
         problem: problemId
@@ -22,7 +30,7 @@ const evaluateSubmission = async (problemId, code, language) => {
     for (const testCase of testCases) {
 
         const result = await executeCode(
-            code,
+            executionCode,
             language,
             testCase.input
         );
