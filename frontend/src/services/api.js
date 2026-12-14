@@ -90,10 +90,15 @@ export const testCasesApi = {
 };
 
 export const compilerApi = {
-  run: ({ code, language, input = '' }, token) =>
+  run: ({ code, language, input = '', problemId }, token) =>
     request('/compiler/run', {
       method: 'POST',
-      body: { code, language, input },
+      body: {
+        code,
+        language,
+        input,
+        ...(problemId ? { problemId } : {}),
+      },
       token,
       requiresAuth: true,
     }),

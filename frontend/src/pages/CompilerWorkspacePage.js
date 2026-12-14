@@ -163,7 +163,10 @@ export default function CompilerWorkspacePage() {
     setExecState({ mode: 'running', action: 'run' });
 
     try {
-      const data = await compilerApi.run({ code, language, input: stdin }, token);
+      const data = await compilerApi.run(
+        { code, language, input: stdin, problemId },
+        token
+      );
       const result = data?.result || {};
       const statusStr = (result.status || '').toLowerCase();
       const hasError =
@@ -199,7 +202,7 @@ export default function CompilerWorkspacePage() {
     } finally {
       setRunning(false);
     }
-  }, [code, language, stdin, token, logout, showToast]);
+  }, [code, language, stdin, problemId, token, logout, showToast]);
 
   const handleSubmitCode = async () => {
     if (!problemId) return;

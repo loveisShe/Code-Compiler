@@ -527,7 +527,7 @@ export default function ProblemsDashboardPage() {
                 <span aria-hidden="true">·</span>
                 <span>{topicGroups.length || 18} Topics</span>
               </div>
-              <h1 className="page-title">Striver&apos;s A2Z DSA Sheet</h1>
+              <h1 className="page-title">DSA Sheet</h1>
               <p className="page-subtitle">
                 Learn data structures and algorithms in a clear sequence, from programming
                 foundations to advanced problems. Track your progress and solve in the workspace.
